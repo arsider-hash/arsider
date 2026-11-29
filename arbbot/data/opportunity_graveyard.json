@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T09:52:59+00:00",
+  "generated_at_utc": "2026-11-29T11:09:08+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 671,
+      "snapshots": 672,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 671,
-      "consecutive_non_survivals": 671,
+      "insufficient": 672,
+      "consecutive_non_survivals": 672,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 671,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 672,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-11-29T09:49:24+00:00",
+      "last_seen_utc": "2026-11-29T11:05:30+00:00",
       "last_latest_edge_bps": 43.5,
-      "last_median_positive_edge_bps": 39.5,
+      "last_median_positive_edge_bps": 40.0,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-11-29T09:52:59+00:00"
+      "updated_at_utc": "2026-11-29T11:09:08+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3139,23 +3139,24 @@
     "funding_spread|MMTUSDT": {
       "strategy": "funding_spread",
       "label": "MMTUSDT",
-      "snapshots": 1,
+      "snapshots": 2,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 1,
-      "consecutive_non_survivals": 1,
+      "insufficient": 2,
+      "consecutive_non_survivals": 2,
       "reason_counts": {
-        "persistence=0.552; need at least 0.70": 1
+        "persistence=0.552; need at least 0.70": 1,
+        "persistence=0.581; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-11-29T09:48:37+00:00",
-      "last_latest_edge_bps": 6.977,
-      "last_median_positive_edge_bps": 14.4145,
-      "last_persistence": 0.5517,
+      "last_seen_utc": "2026-11-29T11:04:42+00:00",
+      "last_latest_edge_bps": 16.822,
+      "last_median_positive_edge_bps": 14.5635,
+      "last_persistence": 0.5806,
       "last_reasons": [
-        "persistence=0.552; need at least 0.70"
+        "persistence=0.581; need at least 0.70"
       ],
-      "updated_at_utc": "2026-11-29T09:52:59+00:00"
+      "updated_at_utc": "2026-11-29T11:09:08+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
