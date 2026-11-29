@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T08:42:46+00:00",
+  "generated_at_utc": "2026-11-29T09:52:59+00:00",
   "verdict": "INSUFFICIENT_EVIDENCE",
   "selected": {
     "key": "stable_dislocation|FDUSD:Binance",
@@ -7,8 +7,8 @@
     "label": "FDUSD:Binance",
     "direction": "below peg",
     "venue": "Binance",
-    "observations": 22,
-    "positive_observations": 22,
+    "observations": 23,
+    "positive_observations": 23,
     "persistence": 1.0,
     "median_positive_edge_bps": 39.5,
     "p90_positive_edge_bps": 43.5,
@@ -16,8 +16,8 @@
     "latest_edge_bps": 43.5,
     "research_score": 100.0,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-11-29T08:39:07+00:00",
-    "latest_age_seconds": 59.1,
+    "last_seen_utc": "2026-11-29T09:49:24+00:00",
+    "latest_age_seconds": 56.9,
     "current_signal_fresh": true,
     "capital_utilisation": 1.0,
     "capital_efficiency_score": 100.0,
@@ -78,19 +78,19 @@
       "check": "freshness",
       "status": "PASS",
       "severity": "hard",
-      "detail": "candidate age 219s"
+      "detail": "candidate age 215s"
     },
     {
       "check": "sample_presence",
       "status": "PASS",
       "severity": "hard",
-      "detail": "22 observations; need at least 6"
+      "detail": "23 observations; need at least 6"
     },
     {
       "check": "positive_edge_evidence",
       "status": "PASS",
       "severity": "hard",
-      "detail": "positive_observations=22, median_positive_edge_bps=39.5000"
+      "detail": "positive_observations=23, median_positive_edge_bps=39.5000"
     },
     {
       "check": "persistence",
