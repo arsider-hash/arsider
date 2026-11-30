@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T00:03:46+00:00",
+  "generated_at_utc": "2026-11-30T00:52:41+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -3159,11 +3159,11 @@
     "funding_spread|FIGHTUSDT": {
       "strategy": "funding_spread",
       "label": "FIGHTUSDT",
-      "snapshots": 3,
-      "survives": 0,
+      "snapshots": 4,
+      "survives": 1,
       "rejected": 0,
       "insufficient": 3,
-      "consecutive_non_survivals": 3,
+      "consecutive_non_survivals": 0,
       "reason_counts": {
         "4 observations; need at least 6": 1,
         "5 observations; need at least 6": 1,
@@ -3171,17 +3171,13 @@
         "latest/median edge ratio=0.035; latest=0.808 bps/8h, median=22.894; require >= 0.25 to rule out sharp edge decay": 1,
         "no matching executable-entry probe at EUR 250 for FIGHTUSDT short Bitget / long Gate": 1
       },
-      "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-11-29T23:59:13+00:00",
-      "last_latest_edge_bps": 0.808,
-      "last_median_positive_edge_bps": 22.894,
-      "last_persistence": 0.6667,
-      "last_reasons": [
-        "persistence=0.667; need at least 0.70",
-        "latest/median edge ratio=0.035; latest=0.808 bps/8h, median=22.894; require >= 0.25 to rule out sharp edge decay",
-        "no matching executable-entry probe at EUR 250 for FIGHTUSDT short Bitget / long Gate"
-      ],
-      "updated_at_utc": "2026-11-30T00:03:46+00:00"
+      "last_verdict": "SURVIVES_KILLER",
+      "last_seen_utc": "2026-11-30T00:48:08+00:00",
+      "last_latest_edge_bps": 12.084,
+      "last_median_positive_edge_bps": 21.578,
+      "last_persistence": 0.7143,
+      "last_reasons": [],
+      "updated_at_utc": "2026-11-30T00:52:41+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
