@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-30T00:04:07+00:00",
+  "generated_at_utc": "2026-11-30T00:53:03+00:00",
   "status": "SIMULATED",
   "starting_capital_eur": 250.0,
   "window_days": 30,
-  "window_end_utc": "2026-11-29T18:29:15+00:00",
-  "window_start_utc": "2026-10-30T18:29:15+00:00",
-  "proof_window_span_days": 29.9106,
-  "eligible_events": 39,
+  "window_end_utc": "2026-11-30T00:48:08+00:00",
+  "window_start_utc": "2026-10-31T00:48:08+00:00",
+  "proof_window_span_days": 29.8083,
+  "eligible_events": 38,
   "rejected_input_events": 0,
   "plans_tested": 3,
   "best_plan": {
@@ -17,18 +17,18 @@
     "venue_count": 2,
     "total_preallocated_eur": 250.0,
     "idle_unallocated_eur": 0.0,
-    "accepted_events": 4,
-    "net_eur": 1.89437,
-    "human_minutes": 8.0,
-    "average_locked_capital_eur": 233.333,
+    "accepted_events": 5,
+    "net_eur": 1.926306,
+    "human_minutes": 10.0,
+    "average_locked_capital_eur": 291.667,
     "missed": {
-      "capital_busy": 35
+      "capital_busy": 33
     },
     "accepted": [
       {
-        "event_id": "crypto|funding_spread|INTWUSDT|2026-10-30T20:38:02+00:00|250",
-        "observed_at_utc": "2026-10-30T20:38:02+00:00",
-        "release_at_utc": "2026-11-06T20:38:02+00:00",
+        "event_id": "crypto|funding_spread|INTWUSDT|2026-10-31T05:24:13+00:00|250",
+        "observed_at_utc": "2026-10-31T05:24:13+00:00",
+        "release_at_utc": "2026-11-07T05:24:13+00:00",
         "habitat": "crypto",
         "strategy": "funding_spread",
         "label": "INTWUSDT",
@@ -36,21 +36,21 @@
           "Bitget": 125.0,
           "Gate": 125.0
         },
-        "expected_net_eur": 0.05300875,
+        "expected_net_eur": 0.01982125,
         "human_minutes": 2.0
       },
       {
-        "event_id": "crypto|funding_spread|AKEUSDT|2026-11-06T22:14:59+00:00|250",
-        "observed_at_utc": "2026-11-06T22:14:59+00:00",
-        "release_at_utc": "2026-11-13T22:14:59+00:00",
+        "event_id": "crypto|funding_spread|ONEUSDT|2026-11-07T08:48:56+00:00|250",
+        "observed_at_utc": "2026-11-07T08:48:56+00:00",
+        "release_at_utc": "2026-11-14T08:48:56+00:00",
         "habitat": "crypto",
         "strategy": "funding_spread",
-        "label": "AKEUSDT",
+        "label": "ONEUSDT",
         "required_preallocation_eur": {
           "Bitget": 125.0,
           "Gate": 125.0
         },
-        "expected_net_eur": 0.07031437,
+        "expected_net_eur": 0.06884125,
         "human_minutes": 2.0
       },
       {
@@ -79,6 +79,20 @@
           "Gate": 125.0
         },
         "expected_net_eur": 0.08567187,
+        "human_minutes": 2.0
+      },
+      {
+        "event_id": "crypto|funding_spread|FIGHTUSDT|2026-11-30T00:48:08+00:00|250",
+        "observed_at_utc": "2026-11-30T00:48:08+00:00",
+        "release_at_utc": "2026-12-07T00:48:08+00:00",
+        "habitat": "crypto",
+        "strategy": "funding_spread",
+        "label": "FIGHTUSDT",
+        "required_preallocation_eur": {
+          "Bitget": 125.0,
+          "Gate": 125.0
+        },
+        "expected_net_eur": 0.06659625,
         "human_minutes": 2.0
       }
     ]
@@ -91,18 +105,18 @@
     "venue_count": 2,
     "total_preallocated_eur": 250.0,
     "idle_unallocated_eur": 0.0,
-    "accepted_events": 4,
-    "net_eur": 1.89437,
-    "human_minutes": 8.0,
-    "average_locked_capital_eur": 233.333,
+    "accepted_events": 5,
+    "net_eur": 1.926306,
+    "human_minutes": 10.0,
+    "average_locked_capital_eur": 291.667,
     "missed": {
-      "capital_busy": 35
+      "capital_busy": 33
     },
     "accepted": [
       {
-        "event_id": "crypto|funding_spread|INTWUSDT|2026-10-30T20:38:02+00:00|250",
-        "observed_at_utc": "2026-10-30T20:38:02+00:00",
-        "release_at_utc": "2026-11-06T20:38:02+00:00",
+        "event_id": "crypto|funding_spread|INTWUSDT|2026-10-31T05:24:13+00:00|250",
+        "observed_at_utc": "2026-10-31T05:24:13+00:00",
+        "release_at_utc": "2026-11-07T05:24:13+00:00",
         "habitat": "crypto",
         "strategy": "funding_spread",
         "label": "INTWUSDT",
@@ -110,21 +124,21 @@
           "Bitget": 125.0,
           "Gate": 125.0
         },
-        "expected_net_eur": 0.05300875,
+        "expected_net_eur": 0.01982125,
         "human_minutes": 2.0
       },
       {
-        "event_id": "crypto|funding_spread|AKEUSDT|2026-11-06T22:14:59+00:00|250",
-        "observed_at_utc": "2026-11-06T22:14:59+00:00",
-        "release_at_utc": "2026-11-13T22:14:59+00:00",
+        "event_id": "crypto|funding_spread|ONEUSDT|2026-11-07T08:48:56+00:00|250",
+        "observed_at_utc": "2026-11-07T08:48:56+00:00",
+        "release_at_utc": "2026-11-14T08:48:56+00:00",
         "habitat": "crypto",
         "strategy": "funding_spread",
-        "label": "AKEUSDT",
+        "label": "ONEUSDT",
         "required_preallocation_eur": {
           "Bitget": 125.0,
           "Gate": 125.0
         },
-        "expected_net_eur": 0.07031437,
+        "expected_net_eur": 0.06884125,
         "human_minutes": 2.0
       },
       {
@@ -153,6 +167,20 @@
           "Gate": 125.0
         },
         "expected_net_eur": 0.08567187,
+        "human_minutes": 2.0
+      },
+      {
+        "event_id": "crypto|funding_spread|FIGHTUSDT|2026-11-30T00:48:08+00:00|250",
+        "observed_at_utc": "2026-11-30T00:48:08+00:00",
+        "release_at_utc": "2026-12-07T00:48:08+00:00",
+        "habitat": "crypto",
+        "strategy": "funding_spread",
+        "label": "FIGHTUSDT",
+        "required_preallocation_eur": {
+          "Bitget": 125.0,
+          "Gate": 125.0
+        },
+        "expected_net_eur": 0.06659625,
         "human_minutes": 2.0
       }
     ]
