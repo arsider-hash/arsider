@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T23:31:07+00:00",
+  "generated_at_utc": "2026-11-30T23:58:57+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 683,
+      "snapshots": 684,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 683,
-      "consecutive_non_survivals": 683,
+      "insufficient": 684,
+      "consecutive_non_survivals": 684,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 683,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 684,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-11-30T22:51:21+00:00",
-      "last_latest_edge_bps": 49.5,
-      "last_median_positive_edge_bps": 45.0,
+      "last_seen_utc": "2026-11-30T23:55:25+00:00",
+      "last_latest_edge_bps": 46.5,
+      "last_median_positive_edge_bps": 45.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-11-30T22:55:02+00:00"
+      "updated_at_utc": "2026-11-30T23:58:57+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3195,23 +3195,24 @@
     "funding_spread|EULUSDT": {
       "strategy": "funding_spread",
       "label": "EULUSDT",
-      "snapshots": 1,
+      "snapshots": 2,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 1,
-      "consecutive_non_survivals": 1,
+      "insufficient": 2,
+      "consecutive_non_survivals": 2,
       "reason_counts": {
-        "5 observations; need at least 6": 1
+        "5 observations; need at least 6": 1,
+        "persistence=0.500; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-11-30T10:49:26+00:00",
-      "last_latest_edge_bps": 176.36,
-      "last_median_positive_edge_bps": 151.5,
-      "last_persistence": 0.8,
+      "last_seen_utc": "2026-11-30T23:54:51+00:00",
+      "last_latest_edge_bps": 31.84,
+      "last_median_positive_edge_bps": 31.84,
+      "last_persistence": 0.5,
       "last_reasons": [
-        "5 observations; need at least 6"
+        "persistence=0.500; need at least 0.70"
       ],
-      "updated_at_utc": "2026-11-30T10:53:57+00:00"
+      "updated_at_utc": "2026-11-30T23:58:57+00:00"
     },
     "funding_spread|WLFIUSDT": {
       "strategy": "funding_spread",
