@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T11:28:30+00:00",
+  "generated_at_utc": "2026-12-03T11:24:58+00:00",
   "verdict": "INSUFFICIENT_EVIDENCE",
   "selected": {
     "key": "stable_dislocation|FDUSD:Binance",
@@ -7,25 +7,25 @@
     "label": "FDUSD:Binance",
     "direction": "below peg",
     "venue": "Binance",
-    "observations": 12,
-    "positive_observations": 12,
+    "observations": 8,
+    "positive_observations": 8,
     "persistence": 1.0,
-    "median_positive_edge_bps": 46.5,
-    "p90_positive_edge_bps": 49.5,
-    "max_edge_bps": 49.5,
-    "latest_edge_bps": 47.0,
-    "research_score": 100.0,
+    "median_positive_edge_bps": 46.75,
+    "p90_positive_edge_bps": 48.0,
+    "max_edge_bps": 48.0,
+    "latest_edge_bps": 48.0,
+    "research_score": 93.33,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-02T11:24:51+00:00",
-    "latest_age_seconds": 59.1,
+    "last_seen_utc": "2026-12-03T11:21:16+00:00",
+    "latest_age_seconds": 62.2,
     "current_signal_fresh": true,
     "capital_utilisation": 1.0,
-    "capital_efficiency_score": 100.0,
-    "economic_relevance_score": 100.0,
+    "capital_efficiency_score": 93.33,
+    "economic_relevance_score": 93.33,
     "economic_relevance": {
       "reference_budget_eur": 250,
       "reference_basis": "paper_profit_per_event_at_median_edge",
-      "reference_payoff_eur": 1.1625,
+      "reference_payoff_eur": 1.1687,
       "reference_target_eur": 0.25,
       "relevance_factor": 1.0,
       "economically_material_at_reference_budget": true
@@ -34,32 +34,32 @@
       "25": {
         "total_budget": 25,
         "effective_capital_per_edge": 25.0,
-        "paper_profit_per_event_at_median_edge": 0.1163
+        "paper_profit_per_event_at_median_edge": 0.1169
       },
       "50": {
         "total_budget": 50,
         "effective_capital_per_edge": 50.0,
-        "paper_profit_per_event_at_median_edge": 0.2325
+        "paper_profit_per_event_at_median_edge": 0.2338
       },
       "100": {
         "total_budget": 100,
         "effective_capital_per_edge": 100.0,
-        "paper_profit_per_event_at_median_edge": 0.465
+        "paper_profit_per_event_at_median_edge": 0.4675
       },
       "250": {
         "total_budget": 250,
         "effective_capital_per_edge": 250.0,
-        "paper_profit_per_event_at_median_edge": 1.1625
+        "paper_profit_per_event_at_median_edge": 1.1687
       },
       "500": {
         "total_budget": 500,
         "effective_capital_per_edge": 500.0,
-        "paper_profit_per_event_at_median_edge": 2.325
+        "paper_profit_per_event_at_median_edge": 2.3375
       },
       "1000": {
         "total_budget": 1000,
         "effective_capital_per_edge": 1000.0,
-        "paper_profit_per_event_at_median_edge": 4.65
+        "paper_profit_per_event_at_median_edge": 4.675
       }
     },
     "monthly_income_lens": {
@@ -78,19 +78,19 @@
       "check": "freshness",
       "status": "PASS",
       "severity": "hard",
-      "detail": "candidate age 220s"
+      "detail": "candidate age 223s"
     },
     {
       "check": "sample_presence",
       "status": "PASS",
       "severity": "hard",
-      "detail": "12 observations; need at least 6"
+      "detail": "8 observations; need at least 6"
     },
     {
       "check": "positive_edge_evidence",
       "status": "PASS",
       "severity": "hard",
-      "detail": "positive_observations=12, median_positive_edge_bps=46.5000"
+      "detail": "positive_observations=8, median_positive_edge_bps=46.7500"
     },
     {
       "check": "persistence",
@@ -102,13 +102,13 @@
       "check": "latest_edge_sign",
       "status": "PASS",
       "severity": "soft",
-      "detail": "latest_edge_bps=47.0000"
+      "detail": "latest_edge_bps=48.0000"
     },
     {
       "check": "economic_relevance",
       "status": "PASS",
       "severity": "soft",
-      "detail": "economic_relevance_score=100.00"
+      "detail": "economic_relevance_score=93.33"
     },
     {
       "check": "burst_validation",
