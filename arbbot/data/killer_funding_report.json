@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-03T13:48:22+00:00",
-  "verdict": "INSUFFICIENT_EVIDENCE",
+  "generated_at_utc": "2026-12-04T07:49:14+00:00",
+  "verdict": "REJECTED",
   "selected": {
     "key": "funding_spread|MEMEUSDT",
     "strategy": "funding_spread",
@@ -15,10 +15,10 @@
     "max_edge_bps": 60.32,
     "latest_edge_bps": 39.008,
     "research_score": 71.67,
-    "classification": "watch",
+    "classification": "noise",
     "last_seen_utc": "2026-12-03T13:44:10+00:00",
-    "latest_age_seconds": 95.6,
-    "current_signal_fresh": true,
+    "latest_age_seconds": 64948.8,
+    "current_signal_fresh": false,
     "current_direction_stability": 0.8333,
     "current_direction_observations": 5,
     "direction_stability_required_for_watch": 0.5,
@@ -166,9 +166,9 @@
   "checks": [
     {
       "check": "freshness",
-      "status": "PASS",
+      "status": "FAIL",
       "severity": "hard",
-      "detail": "candidate age 253s"
+      "detail": "candidate age 65105s"
     },
     {
       "check": "sample_presence",
@@ -220,9 +220,9 @@
     },
     {
       "check": "funding_executable_entry",
-      "status": "PASS",
+      "status": "INSUFFICIENT",
       "severity": "hard",
-      "detail": "EUR 250 executable adverse basis=19.780 bps, recovery=0.51 funding periods; require <= 3.00"
+      "detail": "no matching executable-entry probe at EUR 250 for MEMEUSDT long Bitget / short Gate"
     },
     {
       "check": "shadow_evidence",
@@ -231,9 +231,12 @@
       "detail": "no matching shadow history"
     }
   ],
-  "hard_failures": [],
+  "hard_failures": [
+    "candidate age 65105s"
+  ],
   "insufficient_evidence": [
-    "persistence=0.667; need at least 0.70"
+    "persistence=0.667; need at least 0.70",
+    "no matching executable-entry probe at EUR 250 for MEMEUSDT long Bitget / short Gate"
   ],
   "policy": {
     "max_staleness_seconds": 900,
