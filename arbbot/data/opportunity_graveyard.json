@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T07:54:30+00:00",
+  "generated_at_utc": "2026-12-04T08:30:12+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 697,
+      "snapshots": 698,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 697,
-      "consecutive_non_survivals": 697,
+      "insufficient": 698,
+      "consecutive_non_survivals": 698,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 697,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 698,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-04T07:50:47+00:00",
-      "last_latest_edge_bps": 56.5,
-      "last_median_positive_edge_bps": 48.0,
+      "last_seen_utc": "2026-12-04T08:26:31+00:00",
+      "last_latest_edge_bps": 62.5,
+      "last_median_positive_edge_bps": 49.25,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-04T07:54:30+00:00"
+      "updated_at_utc": "2026-12-04T08:30:12+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3282,6 +3282,27 @@
         "no matching executable-entry probe at EUR 250 for MEMEUSDT long Bitget / short Gate"
       ],
       "updated_at_utc": "2026-12-04T07:54:30+00:00"
+    },
+    "funding_spread|EVAAUSDT": {
+      "strategy": "funding_spread",
+      "label": "EVAAUSDT",
+      "snapshots": 1,
+      "survives": 0,
+      "rejected": 0,
+      "insufficient": 1,
+      "consecutive_non_survivals": 1,
+      "reason_counts": {
+        "persistence=0.615; need at least 0.70": 1
+      },
+      "last_verdict": "INSUFFICIENT_EVIDENCE",
+      "last_seen_utc": "2026-12-04T08:25:41+00:00",
+      "last_latest_edge_bps": 376.792,
+      "last_median_positive_edge_bps": 63.3135,
+      "last_persistence": 0.6154,
+      "last_reasons": [
+        "persistence=0.615; need at least 0.70"
+      ],
+      "updated_at_utc": "2026-12-04T08:30:12+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
