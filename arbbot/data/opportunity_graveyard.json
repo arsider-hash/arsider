@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T17:08:34+00:00",
+  "generated_at_utc": "2026-12-05T14:05:13+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 710,
+      "snapshots": 709,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 710,
-      "consecutive_non_survivals": 710,
+      "insufficient": 709,
+      "consecutive_non_survivals": 709,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 710,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 709,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-05T17:04:47+00:00",
-      "last_latest_edge_bps": 70.0,
-      "last_median_positive_edge_bps": 63.0,
+      "last_seen_utc": "2026-12-05T14:01:38+00:00",
+      "last_latest_edge_bps": 72.5,
+      "last_median_positive_edge_bps": 62.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-05T17:08:34+00:00"
+      "updated_at_utc": "2026-12-05T14:05:13+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3296,30 +3296,26 @@
     "funding_spread|EVAAUSDT": {
       "strategy": "funding_spread",
       "label": "EVAAUSDT",
-      "snapshots": 3,
+      "snapshots": 2,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 3,
-      "consecutive_non_survivals": 3,
+      "insufficient": 2,
+      "consecutive_non_survivals": 2,
       "reason_counts": {
         "persistence=0.615; need at least 0.70": 1,
         "persistence=0.625; need at least 0.70": 1,
-        "latest/median edge ratio=0.250; latest=95.684 bps/8h, median=383.462; require >= 0.25 to rule out sharp edge decay": 1,
-        "persistence=0.412; need at least 0.70": 1,
-        "latest/median edge ratio=0.162; latest=14.016 bps/8h, median=86.456; require >= 0.25 to rule out sharp edge decay": 1,
-        "latest funding direction matches 41% of independent basis buckets; require >= 50%": 1
+        "latest/median edge ratio=0.250; latest=95.684 bps/8h, median=383.462; require >= 0.25 to rule out sharp edge decay": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-05T17:03:54+00:00",
-      "last_latest_edge_bps": 14.016,
-      "last_median_positive_edge_bps": 86.456,
-      "last_persistence": 0.4118,
+      "last_seen_utc": "2026-12-05T14:00:56+00:00",
+      "last_latest_edge_bps": 95.684,
+      "last_median_positive_edge_bps": 383.462,
+      "last_persistence": 0.625,
       "last_reasons": [
-        "persistence=0.412; need at least 0.70",
-        "latest/median edge ratio=0.162; latest=14.016 bps/8h, median=86.456; require >= 0.25 to rule out sharp edge decay",
-        "latest funding direction matches 41% of independent basis buckets; require >= 50%"
+        "persistence=0.625; need at least 0.70",
+        "latest/median edge ratio=0.250; latest=95.684 bps/8h, median=383.462; require >= 0.25 to rule out sharp edge decay"
       ],
-      "updated_at_utc": "2026-12-05T17:08:34+00:00"
+      "updated_at_utc": "2026-12-05T14:05:13+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
