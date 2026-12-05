@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T08:13:38+00:00",
+  "generated_at_utc": "2026-12-05T14:05:11+00:00",
   "state": "DIAGNOSTIC_ONLY",
   "selected": {
     "key": "stable_dislocation|FDUSD:Binance",
@@ -7,17 +7,17 @@
     "label": "FDUSD:Binance",
     "direction": "below peg",
     "venue": "Binance",
-    "observations": 16,
-    "positive_observations": 16,
+    "observations": 13,
+    "positive_observations": 13,
     "persistence": 1.0,
-    "median_positive_edge_bps": 55.5,
-    "p90_positive_edge_bps": 71.5,
+    "median_positive_edge_bps": 62.5,
+    "p90_positive_edge_bps": 72.5,
     "max_edge_bps": 80.0,
-    "latest_edge_bps": 65.5,
+    "latest_edge_bps": 72.5,
     "research_score": 100.0,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-05T08:10:00+00:00",
-    "latest_age_seconds": 58.9,
+    "last_seen_utc": "2026-12-05T14:01:38+00:00",
+    "latest_age_seconds": 57.3,
     "current_signal_fresh": true,
     "capital_utilisation": 1.0,
     "capital_efficiency_score": 100.0,
@@ -25,7 +25,7 @@
     "economic_relevance": {
       "reference_budget_eur": 250,
       "reference_basis": "paper_profit_per_event_at_median_edge",
-      "reference_payoff_eur": 1.3875,
+      "reference_payoff_eur": 1.5625,
       "reference_target_eur": 0.25,
       "relevance_factor": 1.0,
       "economically_material_at_reference_budget": true
@@ -34,32 +34,32 @@
       "25": {
         "total_budget": 25,
         "effective_capital_per_edge": 25.0,
-        "paper_profit_per_event_at_median_edge": 0.1388
+        "paper_profit_per_event_at_median_edge": 0.1562
       },
       "50": {
         "total_budget": 50,
         "effective_capital_per_edge": 50.0,
-        "paper_profit_per_event_at_median_edge": 0.2775
+        "paper_profit_per_event_at_median_edge": 0.3125
       },
       "100": {
         "total_budget": 100,
         "effective_capital_per_edge": 100.0,
-        "paper_profit_per_event_at_median_edge": 0.555
+        "paper_profit_per_event_at_median_edge": 0.625
       },
       "250": {
         "total_budget": 250,
         "effective_capital_per_edge": 250.0,
-        "paper_profit_per_event_at_median_edge": 1.3875
+        "paper_profit_per_event_at_median_edge": 1.5625
       },
       "500": {
         "total_budget": 500,
         "effective_capital_per_edge": 500.0,
-        "paper_profit_per_event_at_median_edge": 2.775
+        "paper_profit_per_event_at_median_edge": 3.125
       },
       "1000": {
         "total_budget": 1000,
         "effective_capital_per_edge": 1000.0,
-        "paper_profit_per_event_at_median_edge": 5.55
+        "paper_profit_per_event_at_median_edge": 6.25
       }
     },
     "monthly_income_lens": {
@@ -78,75 +78,75 @@
   "rows": [
     {
       "budget": 25,
-      "entry_vwap": 0.9935,
-      "base_qty": 25.16356316,
-      "immediate_exit_vwap": 0.9934,
-      "immediate_roundtrip_edge_bps": -1.0065,
+      "entry_vwap": 0.9928,
+      "base_qty": 25.1813054,
+      "immediate_exit_vwap": 0.9927,
+      "immediate_roundtrip_edge_bps": -1.0073,
       "convergence_exit_price_assumption": 0.9999,
-      "convergence_edge_before_friction_bps": 64.4187,
+      "convergence_edge_before_friction_bps": 71.5149,
       "friction_stress_bps": 5.0,
-      "convergence_edge_after_friction_bps": 59.4187,
-      "paper_profit_eur_if_full_convergence": 0.1485
+      "convergence_edge_after_friction_bps": 66.5149,
+      "paper_profit_eur_if_full_convergence": 0.1663
     },
     {
       "budget": 50,
-      "entry_vwap": 0.9935,
-      "base_qty": 50.32712632,
-      "immediate_exit_vwap": 0.9934,
-      "immediate_roundtrip_edge_bps": -1.0065,
+      "entry_vwap": 0.9928,
+      "base_qty": 50.3626108,
+      "immediate_exit_vwap": 0.9927,
+      "immediate_roundtrip_edge_bps": -1.0073,
       "convergence_exit_price_assumption": 0.9999,
-      "convergence_edge_before_friction_bps": 64.4187,
+      "convergence_edge_before_friction_bps": 71.5149,
       "friction_stress_bps": 5.0,
-      "convergence_edge_after_friction_bps": 59.4187,
-      "paper_profit_eur_if_full_convergence": 0.2971
+      "convergence_edge_after_friction_bps": 66.5149,
+      "paper_profit_eur_if_full_convergence": 0.3326
     },
     {
       "budget": 100,
-      "entry_vwap": 0.9935,
-      "base_qty": 100.65425264,
-      "immediate_exit_vwap": 0.9934,
-      "immediate_roundtrip_edge_bps": -1.0065,
+      "entry_vwap": 0.9928,
+      "base_qty": 100.7252216,
+      "immediate_exit_vwap": 0.9927,
+      "immediate_roundtrip_edge_bps": -1.0073,
       "convergence_exit_price_assumption": 0.9999,
-      "convergence_edge_before_friction_bps": 64.4187,
+      "convergence_edge_before_friction_bps": 71.5149,
       "friction_stress_bps": 5.0,
-      "convergence_edge_after_friction_bps": 59.4187,
-      "paper_profit_eur_if_full_convergence": 0.5942
+      "convergence_edge_after_friction_bps": 66.5149,
+      "paper_profit_eur_if_full_convergence": 0.6651
     },
     {
       "budget": 250,
-      "entry_vwap": 0.9935,
-      "base_qty": 251.63563161,
-      "immediate_exit_vwap": 0.9934,
-      "immediate_roundtrip_edge_bps": -1.0065,
+      "entry_vwap": 0.9928,
+      "base_qty": 251.81305399,
+      "immediate_exit_vwap": 0.9927,
+      "immediate_roundtrip_edge_bps": -1.0073,
       "convergence_exit_price_assumption": 0.9999,
-      "convergence_edge_before_friction_bps": 64.4187,
+      "convergence_edge_before_friction_bps": 71.5149,
       "friction_stress_bps": 5.0,
-      "convergence_edge_after_friction_bps": 59.4187,
-      "paper_profit_eur_if_full_convergence": 1.4855
+      "convergence_edge_after_friction_bps": 66.5149,
+      "paper_profit_eur_if_full_convergence": 1.6629
     },
     {
       "budget": 500,
-      "entry_vwap": 0.9935,
-      "base_qty": 503.27126321,
-      "immediate_exit_vwap": 0.9934,
-      "immediate_roundtrip_edge_bps": -1.0065,
+      "entry_vwap": 0.9928,
+      "base_qty": 503.62610798,
+      "immediate_exit_vwap": 0.9927,
+      "immediate_roundtrip_edge_bps": -1.0073,
       "convergence_exit_price_assumption": 0.9999,
-      "convergence_edge_before_friction_bps": 64.4187,
+      "convergence_edge_before_friction_bps": 71.5149,
       "friction_stress_bps": 5.0,
-      "convergence_edge_after_friction_bps": 59.4187,
-      "paper_profit_eur_if_full_convergence": 2.9709
+      "convergence_edge_after_friction_bps": 66.5149,
+      "paper_profit_eur_if_full_convergence": 3.3257
     },
     {
       "budget": 1000,
-      "entry_vwap": 0.9935,
-      "base_qty": 1006.54252642,
-      "immediate_exit_vwap": 0.9934,
-      "immediate_roundtrip_edge_bps": -1.0065,
+      "entry_vwap": 0.9928,
+      "base_qty": 1007.25221595,
+      "immediate_exit_vwap": 0.9927,
+      "immediate_roundtrip_edge_bps": -1.0073,
       "convergence_exit_price_assumption": 0.9999,
-      "convergence_edge_before_friction_bps": 64.4187,
+      "convergence_edge_before_friction_bps": 71.5149,
       "friction_stress_bps": 5.0,
-      "convergence_edge_after_friction_bps": 59.4187,
-      "paper_profit_eur_if_full_convergence": 5.9419
+      "convergence_edge_after_friction_bps": 66.5149,
+      "paper_profit_eur_if_full_convergence": 6.6515
     }
   ],
   "max_positive_budget_under_hypothetical_convergence": 1000,
