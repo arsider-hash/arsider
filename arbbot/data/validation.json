@@ -1,22 +1,22 @@
 {
-  "generated_at_utc": "2026-12-05T04:48:44+00:00",
+  "generated_at_utc": "2026-12-05T00:21:43+00:00",
   "selected": {
     "key": "stable_dislocation|FDUSD:Binance",
     "strategy": "stable_dislocation",
     "label": "FDUSD:Binance",
     "direction": "below peg",
     "venue": "Binance",
-    "observations": 14,
-    "positive_observations": 14,
+    "observations": 13,
+    "positive_observations": 13,
     "persistence": 1.0,
-    "median_positive_edge_bps": 54.0,
+    "median_positive_edge_bps": 53.5,
     "p90_positive_edge_bps": 71.5,
     "max_edge_bps": 80.0,
-    "latest_edge_bps": 68.0,
+    "latest_edge_bps": 71.5,
     "research_score": 100.0,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-05T04:45:04+00:00",
-    "latest_age_seconds": 61.6,
+    "last_seen_utc": "2026-12-05T00:18:10+00:00",
+    "latest_age_seconds": 55.4,
     "current_signal_fresh": true,
     "capital_utilisation": 1.0,
     "capital_efficiency_score": 100.0,
@@ -24,7 +24,7 @@
     "economic_relevance": {
       "reference_budget_eur": 250,
       "reference_basis": "paper_profit_per_event_at_median_edge",
-      "reference_payoff_eur": 1.35,
+      "reference_payoff_eur": 1.3375,
       "reference_target_eur": 0.25,
       "relevance_factor": 1.0,
       "economically_material_at_reference_budget": true
@@ -33,32 +33,32 @@
       "25": {
         "total_budget": 25,
         "effective_capital_per_edge": 25.0,
-        "paper_profit_per_event_at_median_edge": 0.135
+        "paper_profit_per_event_at_median_edge": 0.1338
       },
       "50": {
         "total_budget": 50,
         "effective_capital_per_edge": 50.0,
-        "paper_profit_per_event_at_median_edge": 0.27
+        "paper_profit_per_event_at_median_edge": 0.2675
       },
       "100": {
         "total_budget": 100,
         "effective_capital_per_edge": 100.0,
-        "paper_profit_per_event_at_median_edge": 0.54
+        "paper_profit_per_event_at_median_edge": 0.535
       },
       "250": {
         "total_budget": 250,
         "effective_capital_per_edge": 250.0,
-        "paper_profit_per_event_at_median_edge": 1.35
+        "paper_profit_per_event_at_median_edge": 1.3375
       },
       "500": {
         "total_budget": 500,
         "effective_capital_per_edge": 500.0,
-        "paper_profit_per_event_at_median_edge": 2.7
+        "paper_profit_per_event_at_median_edge": 2.675
       },
       "1000": {
         "total_budget": 1000,
         "effective_capital_per_edge": 1000.0,
-        "paper_profit_per_event_at_median_edge": 5.4
+        "paper_profit_per_event_at_median_edge": 5.35
       }
     },
     "monthly_income_lens": {
@@ -74,39 +74,39 @@
   "valid_edge_samples": 6,
   "positive_samples": 6,
   "survival_rate": 1.0,
-  "median_stressed_bps": 68.25,
-  "min_stressed_bps": 67.5,
-  "max_stressed_bps": 69.5,
+  "median_stressed_bps": 70.5,
+  "min_stressed_bps": 69.5,
+  "max_stressed_bps": 70.5,
   "verdict": "SURVIVES_BURST",
   "samples": [
     {
-      "timestamp_utc": "2026-12-05T04:46:26+00:00",
-      "stressed_bps": 67.5,
-      "candidate": true
-    },
-    {
-      "timestamp_utc": "2026-12-05T04:46:53+00:00",
-      "stressed_bps": 67.5,
-      "candidate": true
-    },
-    {
-      "timestamp_utc": "2026-12-05T04:47:21+00:00",
-      "stressed_bps": 67.5,
-      "candidate": true
-    },
-    {
-      "timestamp_utc": "2026-12-05T04:47:49+00:00",
+      "timestamp_utc": "2026-12-05T00:19:26+00:00",
       "stressed_bps": 69.5,
       "candidate": true
     },
     {
-      "timestamp_utc": "2026-12-05T04:48:16+00:00",
-      "stressed_bps": 69.0,
+      "timestamp_utc": "2026-12-05T00:19:53+00:00",
+      "stressed_bps": 69.5,
       "candidate": true
     },
     {
-      "timestamp_utc": "2026-12-05T04:48:44+00:00",
-      "stressed_bps": 69.0,
+      "timestamp_utc": "2026-12-05T00:20:21+00:00",
+      "stressed_bps": 70.5,
+      "candidate": true
+    },
+    {
+      "timestamp_utc": "2026-12-05T00:20:48+00:00",
+      "stressed_bps": 70.5,
+      "candidate": true
+    },
+    {
+      "timestamp_utc": "2026-12-05T00:21:15+00:00",
+      "stressed_bps": 70.5,
+      "candidate": true
+    },
+    {
+      "timestamp_utc": "2026-12-05T00:21:43+00:00",
+      "stressed_bps": 70.5,
       "candidate": true
     }
   ],
