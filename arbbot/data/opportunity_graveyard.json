@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T19:24:25+00:00",
+  "generated_at_utc": "2026-12-06T19:55:02+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 723,
+      "snapshots": 724,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 723,
-      "consecutive_non_survivals": 723,
+      "insufficient": 724,
+      "consecutive_non_survivals": 724,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 723,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 724,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-06T19:20:45+00:00",
-      "last_latest_edge_bps": 41.5,
-      "last_median_positive_edge_bps": 67.5,
+      "last_seen_utc": "2026-12-06T19:51:28+00:00",
+      "last_latest_edge_bps": 39.5,
+      "last_median_positive_edge_bps": 66.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-06T19:24:25+00:00"
+      "updated_at_utc": "2026-12-06T19:55:02+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -471,25 +471,25 @@
     "funding_spread|POWERUSDT": {
       "strategy": "funding_spread",
       "label": "POWERUSDT",
-      "snapshots": 1,
+      "snapshots": 2,
       "survives": 0,
       "rejected": 1,
-      "insufficient": 0,
-      "consecutive_non_survivals": 1,
+      "insufficient": 1,
+      "consecutive_non_survivals": 2,
       "reason_counts": {
         "candidate age 129536s": 1,
-        "no matching executable-entry probe at EUR 250 for POWERUSDT short Bitget / long Gate": 1
+        "no matching executable-entry probe at EUR 250 for POWERUSDT short Bitget / long Gate": 1,
+        "4 observations; need at least 6": 1
       },
-      "last_verdict": "REJECTED",
-      "last_seen_utc": "2026-09-16T04:57:24+00:00",
-      "last_latest_edge_bps": 11.15,
-      "last_median_positive_edge_bps": 5.825,
-      "last_persistence": 0.7273,
+      "last_verdict": "INSUFFICIENT_EVIDENCE",
+      "last_seen_utc": "2026-12-06T19:50:53+00:00",
+      "last_latest_edge_bps": 32.444,
+      "last_median_positive_edge_bps": 32.626,
+      "last_persistence": 1.0,
       "last_reasons": [
-        "candidate age 129536s",
-        "no matching executable-entry probe at EUR 250 for POWERUSDT short Bitget / long Gate"
+        "4 observations; need at least 6"
       ],
-      "updated_at_utc": "2026-09-17T16:56:20+00:00"
+      "updated_at_utc": "2026-12-06T19:55:02+00:00"
     },
     "funding_spread|ONEUSDT": {
       "strategy": "funding_spread",
