@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T02:55:10+00:00",
+  "generated_at_utc": "2026-12-06T03:03:48+00:00",
   "verdict": "INSUFFICIENT_EVIDENCE",
   "selected": {
     "key": "funding_spread|EVAAUSDT",
@@ -13,11 +13,11 @@
     "median_positive_edge_bps": 359.244,
     "p90_positive_edge_bps": 774.772,
     "max_edge_bps": 813.196,
-    "latest_edge_bps": 38.456,
+    "latest_edge_bps": 44.676,
     "research_score": 72.5,
     "classification": "watch",
-    "last_seen_utc": "2026-12-06T02:50:39+00:00",
-    "latest_age_seconds": 110.5,
+    "last_seen_utc": "2026-12-06T02:59:13+00:00",
+    "latest_age_seconds": 114.4,
     "current_signal_fresh": true,
     "current_direction_stability": 0.5,
     "current_direction_observations": 12,
@@ -168,7 +168,7 @@
       "check": "freshness",
       "status": "PASS",
       "severity": "hard",
-      "detail": "candidate age 271s"
+      "detail": "candidate age 276s"
     },
     {
       "check": "sample_presence",
@@ -192,7 +192,7 @@
       "check": "latest_edge_sign",
       "status": "PASS",
       "severity": "soft",
-      "detail": "latest_edge_bps=38.4560"
+      "detail": "latest_edge_bps=44.6760"
     },
     {
       "check": "economic_relevance",
@@ -204,7 +204,7 @@
       "check": "funding_regime_decay",
       "status": "INSUFFICIENT",
       "severity": "hard",
-      "detail": "latest/median edge ratio=0.107; latest=38.456 bps/8h, median=359.244; require >= 0.25 to rule out sharp edge decay"
+      "detail": "latest/median edge ratio=0.124; latest=44.676 bps/8h, median=359.244; require >= 0.25 to rule out sharp edge decay"
     },
     {
       "check": "funding_basis_persistence",
@@ -222,7 +222,7 @@
       "check": "funding_executable_entry",
       "status": "PASS",
       "severity": "hard",
-      "detail": "EUR 250 executable adverse basis=40.520 bps, recovery=1.05 funding periods; require <= 3.00"
+      "detail": "EUR 250 executable adverse basis=113.807 bps, recovery=2.55 funding periods; require <= 3.00"
     },
     {
       "check": "shadow_evidence",
@@ -234,7 +234,7 @@
   "hard_failures": [],
   "insufficient_evidence": [
     "persistence=0.500; need at least 0.70",
-    "latest/median edge ratio=0.107; latest=38.456 bps/8h, median=359.244; require >= 0.25 to rule out sharp edge decay"
+    "latest/median edge ratio=0.124; latest=44.676 bps/8h, median=359.244; require >= 0.25 to rule out sharp edge decay"
   ],
   "policy": {
     "max_staleness_seconds": 900,
