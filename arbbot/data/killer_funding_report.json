@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T13:17:21+00:00",
-  "verdict": "INSUFFICIENT_EVIDENCE",
+  "generated_at_utc": "2026-12-07T21:49:13+00:00",
+  "verdict": "REJECTED",
   "selected": {
     "key": "funding_spread|KORUUSDT",
     "strategy": "funding_spread",
@@ -15,10 +15,10 @@
     "max_edge_bps": 32.237,
     "latest_edge_bps": 0.0,
     "research_score": 72.92,
-    "classification": "strong_watch",
+    "classification": "noise",
     "last_seen_utc": "2026-12-07T13:13:11+00:00",
-    "latest_age_seconds": 93.2,
-    "current_signal_fresh": true,
+    "latest_age_seconds": 30803.6,
+    "current_signal_fresh": false,
     "current_direction_stability": 1.0,
     "current_direction_observations": 4,
     "direction_stability_required_for_watch": 0.5,
@@ -166,9 +166,9 @@
   "checks": [
     {
       "check": "freshness",
-      "status": "PASS",
+      "status": "FAIL",
       "severity": "hard",
-      "detail": "candidate age 251s"
+      "detail": "candidate age 30963s"
     },
     {
       "check": "sample_presence",
@@ -231,7 +231,9 @@
       "detail": "count=34, positive_rate=1.000, cumulative_paper_pnl=0.281038"
     }
   ],
-  "hard_failures": [],
+  "hard_failures": [
+    "candidate age 30963s"
+  ],
   "insufficient_evidence": [
     "4 observations; need at least 6",
     "latest/median edge ratio=0.000; latest=0.000 bps/8h, median=31.378; require >= 0.25 to rule out sharp edge decay",
