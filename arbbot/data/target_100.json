@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T23:19:25+00:00",
+  "generated_at_utc": "2026-12-07T01:48:50+00:00",
   "challenge": {
     "starting_capital_eur": 250.0,
     "target_net_eur_per_month": 100.0,
@@ -9,11 +9,11 @@
     "hard_max_venues_only_if_materially_justified": 3
   },
   "status": "NOT_DEMONSTRATED",
-  "feasibility_pct": 1.91,
+  "feasibility_pct": 2.05,
   "feasibility_basis": "actual chronological shadow NET from the best static pre-allocation of one EUR250 pool",
   "capital_scheduler_proof": {
     "status": "SIMULATED",
-    "proof_window_span_days": 29.601,
+    "proof_window_span_days": 29.7047,
     "best_plan": {
       "preallocation_eur": {
         "Bitget": 125.0,
@@ -22,10 +22,10 @@
       "venue_count": 2,
       "total_preallocated_eur": 250.0,
       "idle_unallocated_eur": 0.0,
-      "accepted_events": 4,
-      "net_eur": 1.906484,
-      "human_minutes": 8.0,
-      "average_locked_capital_eur": 233.333,
+      "accepted_events": 5,
+      "net_eur": 2.050349,
+      "human_minutes": 10.0,
+      "average_locked_capital_eur": 291.667,
       "missed": {
         "capital_busy": 26
       },
@@ -85,6 +85,20 @@
           },
           "expected_net_eur": 0.06659625,
           "human_minutes": 2.0
+        },
+        {
+          "event_id": "crypto|funding_spread|POWERUSDT|2026-12-07T01:43:39+00:00|250",
+          "observed_at_utc": "2026-12-07T01:43:39+00:00",
+          "release_at_utc": "2026-12-14T01:43:39+00:00",
+          "habitat": "crypto",
+          "strategy": "funding_spread",
+          "label": "POWERUSDT",
+          "required_preallocation_eur": {
+            "Bitget": 125.0,
+            "Gate": 125.0
+          },
+          "expected_net_eur": 0.143865,
+          "human_minutes": 2.0
         }
       ]
     }
@@ -100,35 +114,35 @@
         "label": "POWERUSDT",
         "direction": "long Bitget / short Gate",
         "venue": "Bitget<->Gate",
-        "observations": 6,
-        "positive_observations": 6,
+        "observations": 8,
+        "positive_observations": 8,
         "persistence": 1.0,
-        "median_positive_edge_bps": 28.9705,
+        "median_positive_edge_bps": 24.972,
         "p90_positive_edge_bps": 32.808,
         "max_edge_bps": 34.027,
-        "latest_edge_bps": 20.839,
-        "research_score": 90.0,
+        "latest_edge_bps": 24.447,
+        "research_score": 93.33,
         "classification": "strong_watch",
-        "last_seen_utc": "2026-12-06T23:14:23+00:00",
-        "latest_age_seconds": 111.1,
+        "last_seen_utc": "2026-12-07T01:43:39+00:00",
+        "latest_age_seconds": 118.4,
         "current_signal_fresh": true,
         "current_direction_stability": 1.0,
-        "current_direction_observations": 6,
+        "current_direction_observations": 8,
         "direction_stability_required_for_watch": 0.5,
         "funding_cost_model": {
-          "gross_median_spread_bps_per_8h": 28.9705,
+          "gross_median_spread_bps_per_8h": 24.972,
           "round_trip_cost_bps": 30.0,
           "holding_horizon_days": 7.0,
           "holding_periods_8h": 21.0,
           "amortized_cost_bps_per_8h": 1.4286,
           "amortized_adverse_basis_bps_per_8h": 0.0,
-          "net_median_spread_bps_per_8h": 27.5419,
+          "net_median_spread_bps_per_8h": 23.5434,
           "survives_cost_and_basis_haircuts": true
         },
         "funding_basis_model": {
           "lookback_hours": 48,
           "evidence_bucket_minutes": 15,
-          "observations": 6,
+          "observations": 8,
           "min_observations": 4,
           "evidence_sufficient": true,
           "median_adverse_basis_bps": 0.0,
@@ -136,12 +150,12 @@
           "amortized_adverse_basis_bps_per_8h": 0.0
         },
         "capital_utilisation": 0.5,
-        "capital_efficiency_score": 42.23,
-        "economic_relevance_score": 42.23,
+        "capital_efficiency_score": 39.13,
+        "economic_relevance_score": 39.13,
         "economic_relevance": {
           "reference_budget_eur": 250,
           "reference_basis": "paper_daily_carry_after_cost_and_basis_haircuts",
-          "reference_payoff_eur": 1.0328,
+          "reference_payoff_eur": 0.8829,
           "reference_target_eur": 0.25,
           "relevance_factor": 1.0,
           "economically_material_at_reference_budget": true
@@ -150,62 +164,62 @@
           "25": {
             "total_budget": 25,
             "effective_capital_per_edge": 12.5,
-            "paper_profit_per_event_at_median_edge": 0.0344,
-            "paper_daily_carry_if_persistence_continues": 0.1033,
-            "gross_median_funding_spread_bps_per_8h": 28.9705,
+            "paper_profit_per_event_at_median_edge": 0.0294,
+            "paper_daily_carry_if_persistence_continues": 0.0883,
+            "gross_median_funding_spread_bps_per_8h": 24.972,
             "amortized_round_trip_cost_bps_per_8h": 1.4286,
             "amortized_adverse_basis_bps_per_8h": 0.0,
-            "net_median_funding_spread_bps_per_8h": 27.5419
+            "net_median_funding_spread_bps_per_8h": 23.5434
           },
           "50": {
             "total_budget": 50,
             "effective_capital_per_edge": 25.0,
-            "paper_profit_per_event_at_median_edge": 0.0689,
-            "paper_daily_carry_if_persistence_continues": 0.2066,
-            "gross_median_funding_spread_bps_per_8h": 28.9705,
+            "paper_profit_per_event_at_median_edge": 0.0589,
+            "paper_daily_carry_if_persistence_continues": 0.1766,
+            "gross_median_funding_spread_bps_per_8h": 24.972,
             "amortized_round_trip_cost_bps_per_8h": 1.4286,
             "amortized_adverse_basis_bps_per_8h": 0.0,
-            "net_median_funding_spread_bps_per_8h": 27.5419
+            "net_median_funding_spread_bps_per_8h": 23.5434
           },
           "100": {
             "total_budget": 100,
             "effective_capital_per_edge": 50.0,
-            "paper_profit_per_event_at_median_edge": 0.1377,
-            "paper_daily_carry_if_persistence_continues": 0.4131,
-            "gross_median_funding_spread_bps_per_8h": 28.9705,
+            "paper_profit_per_event_at_median_edge": 0.1177,
+            "paper_daily_carry_if_persistence_continues": 0.3532,
+            "gross_median_funding_spread_bps_per_8h": 24.972,
             "amortized_round_trip_cost_bps_per_8h": 1.4286,
             "amortized_adverse_basis_bps_per_8h": 0.0,
-            "net_median_funding_spread_bps_per_8h": 27.5419
+            "net_median_funding_spread_bps_per_8h": 23.5434
           },
           "250": {
             "total_budget": 250,
             "effective_capital_per_edge": 125.0,
-            "paper_profit_per_event_at_median_edge": 0.3443,
-            "paper_daily_carry_if_persistence_continues": 1.0328,
-            "gross_median_funding_spread_bps_per_8h": 28.9705,
+            "paper_profit_per_event_at_median_edge": 0.2943,
+            "paper_daily_carry_if_persistence_continues": 0.8829,
+            "gross_median_funding_spread_bps_per_8h": 24.972,
             "amortized_round_trip_cost_bps_per_8h": 1.4286,
             "amortized_adverse_basis_bps_per_8h": 0.0,
-            "net_median_funding_spread_bps_per_8h": 27.5419
+            "net_median_funding_spread_bps_per_8h": 23.5434
           },
           "500": {
             "total_budget": 500,
             "effective_capital_per_edge": 250.0,
-            "paper_profit_per_event_at_median_edge": 0.6885,
-            "paper_daily_carry_if_persistence_continues": 2.0656,
-            "gross_median_funding_spread_bps_per_8h": 28.9705,
+            "paper_profit_per_event_at_median_edge": 0.5886,
+            "paper_daily_carry_if_persistence_continues": 1.7658,
+            "gross_median_funding_spread_bps_per_8h": 24.972,
             "amortized_round_trip_cost_bps_per_8h": 1.4286,
             "amortized_adverse_basis_bps_per_8h": 0.0,
-            "net_median_funding_spread_bps_per_8h": 27.5419
+            "net_median_funding_spread_bps_per_8h": 23.5434
           },
           "1000": {
             "total_budget": 1000,
             "effective_capital_per_edge": 500.0,
-            "paper_profit_per_event_at_median_edge": 1.3771,
-            "paper_daily_carry_if_persistence_continues": 4.1313,
-            "gross_median_funding_spread_bps_per_8h": 28.9705,
+            "paper_profit_per_event_at_median_edge": 1.1772,
+            "paper_daily_carry_if_persistence_continues": 3.5315,
+            "gross_median_funding_spread_bps_per_8h": 24.972,
             "amortized_round_trip_cost_bps_per_8h": 1.4286,
             "amortized_adverse_basis_bps_per_8h": 0.0,
-            "net_median_funding_spread_bps_per_8h": 27.5419
+            "net_median_funding_spread_bps_per_8h": 23.5434
           }
         },
         "monthly_income_lens": {
@@ -217,39 +231,39 @@
           ],
           "by_budget": {
             "25": {
-              "paper_monthly_run_rate_if_persistence_continues": 3.1,
+              "paper_monthly_run_rate_if_persistence_continues": 2.65,
               "reaches_100_eur_month": false,
               "reaches_200_eur_month": false
             },
             "50": {
-              "paper_monthly_run_rate_if_persistence_continues": 6.2,
+              "paper_monthly_run_rate_if_persistence_continues": 5.3,
               "reaches_100_eur_month": false,
               "reaches_200_eur_month": false
             },
             "100": {
-              "paper_monthly_run_rate_if_persistence_continues": 12.39,
+              "paper_monthly_run_rate_if_persistence_continues": 10.6,
               "reaches_100_eur_month": false,
               "reaches_200_eur_month": false
             },
             "250": {
-              "paper_monthly_run_rate_if_persistence_continues": 30.98,
+              "paper_monthly_run_rate_if_persistence_continues": 26.49,
               "reaches_100_eur_month": false,
               "reaches_200_eur_month": false
             },
             "500": {
-              "paper_monthly_run_rate_if_persistence_continues": 61.97,
+              "paper_monthly_run_rate_if_persistence_continues": 52.97,
               "reaches_100_eur_month": false,
               "reaches_200_eur_month": false
             },
             "1000": {
-              "paper_monthly_run_rate_if_persistence_continues": 123.94,
+              "paper_monthly_run_rate_if_persistence_continues": 105.94,
               "reaches_100_eur_month": true,
               "reaches_200_eur_month": false
             }
           },
           "approx_total_capital_required_eur": {
-            "100": 806.87,
-            "200": 1613.74
+            "100": 943.86,
+            "200": 1887.72
           },
           "warning": "Linear scaling assumes the same edge, persistence, costs and capacity survive at larger size; this must be separately validated."
         }
@@ -282,35 +296,35 @@
     "label": "POWERUSDT",
     "direction": "long Bitget / short Gate",
     "venue": "Bitget<->Gate",
-    "observations": 6,
-    "positive_observations": 6,
+    "observations": 8,
+    "positive_observations": 8,
     "persistence": 1.0,
-    "median_positive_edge_bps": 28.9705,
+    "median_positive_edge_bps": 24.972,
     "p90_positive_edge_bps": 32.808,
     "max_edge_bps": 34.027,
-    "latest_edge_bps": 20.839,
-    "research_score": 90.0,
+    "latest_edge_bps": 24.447,
+    "research_score": 93.33,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-06T23:14:23+00:00",
-    "latest_age_seconds": 111.1,
+    "last_seen_utc": "2026-12-07T01:43:39+00:00",
+    "latest_age_seconds": 118.4,
     "current_signal_fresh": true,
     "current_direction_stability": 1.0,
-    "current_direction_observations": 6,
+    "current_direction_observations": 8,
     "direction_stability_required_for_watch": 0.5,
     "funding_cost_model": {
-      "gross_median_spread_bps_per_8h": 28.9705,
+      "gross_median_spread_bps_per_8h": 24.972,
       "round_trip_cost_bps": 30.0,
       "holding_horizon_days": 7.0,
       "holding_periods_8h": 21.0,
       "amortized_cost_bps_per_8h": 1.4286,
       "amortized_adverse_basis_bps_per_8h": 0.0,
-      "net_median_spread_bps_per_8h": 27.5419,
+      "net_median_spread_bps_per_8h": 23.5434,
       "survives_cost_and_basis_haircuts": true
     },
     "funding_basis_model": {
       "lookback_hours": 48,
       "evidence_bucket_minutes": 15,
-      "observations": 6,
+      "observations": 8,
       "min_observations": 4,
       "evidence_sufficient": true,
       "median_adverse_basis_bps": 0.0,
@@ -318,12 +332,12 @@
       "amortized_adverse_basis_bps_per_8h": 0.0
     },
     "capital_utilisation": 0.5,
-    "capital_efficiency_score": 42.23,
-    "economic_relevance_score": 42.23,
+    "capital_efficiency_score": 39.13,
+    "economic_relevance_score": 39.13,
     "economic_relevance": {
       "reference_budget_eur": 250,
       "reference_basis": "paper_daily_carry_after_cost_and_basis_haircuts",
-      "reference_payoff_eur": 1.0328,
+      "reference_payoff_eur": 0.8829,
       "reference_target_eur": 0.25,
       "relevance_factor": 1.0,
       "economically_material_at_reference_budget": true
@@ -332,62 +346,62 @@
       "25": {
         "total_budget": 25,
         "effective_capital_per_edge": 12.5,
-        "paper_profit_per_event_at_median_edge": 0.0344,
-        "paper_daily_carry_if_persistence_continues": 0.1033,
-        "gross_median_funding_spread_bps_per_8h": 28.9705,
+        "paper_profit_per_event_at_median_edge": 0.0294,
+        "paper_daily_carry_if_persistence_continues": 0.0883,
+        "gross_median_funding_spread_bps_per_8h": 24.972,
         "amortized_round_trip_cost_bps_per_8h": 1.4286,
         "amortized_adverse_basis_bps_per_8h": 0.0,
-        "net_median_funding_spread_bps_per_8h": 27.5419
+        "net_median_funding_spread_bps_per_8h": 23.5434
       },
       "50": {
         "total_budget": 50,
         "effective_capital_per_edge": 25.0,
-        "paper_profit_per_event_at_median_edge": 0.0689,
-        "paper_daily_carry_if_persistence_continues": 0.2066,
-        "gross_median_funding_spread_bps_per_8h": 28.9705,
+        "paper_profit_per_event_at_median_edge": 0.0589,
+        "paper_daily_carry_if_persistence_continues": 0.1766,
+        "gross_median_funding_spread_bps_per_8h": 24.972,
         "amortized_round_trip_cost_bps_per_8h": 1.4286,
         "amortized_adverse_basis_bps_per_8h": 0.0,
-        "net_median_funding_spread_bps_per_8h": 27.5419
+        "net_median_funding_spread_bps_per_8h": 23.5434
       },
       "100": {
         "total_budget": 100,
         "effective_capital_per_edge": 50.0,
-        "paper_profit_per_event_at_median_edge": 0.1377,
-        "paper_daily_carry_if_persistence_continues": 0.4131,
-        "gross_median_funding_spread_bps_per_8h": 28.9705,
+        "paper_profit_per_event_at_median_edge": 0.1177,
+        "paper_daily_carry_if_persistence_continues": 0.3532,
+        "gross_median_funding_spread_bps_per_8h": 24.972,
         "amortized_round_trip_cost_bps_per_8h": 1.4286,
         "amortized_adverse_basis_bps_per_8h": 0.0,
-        "net_median_funding_spread_bps_per_8h": 27.5419
+        "net_median_funding_spread_bps_per_8h": 23.5434
       },
       "250": {
         "total_budget": 250,
         "effective_capital_per_edge": 125.0,
-        "paper_profit_per_event_at_median_edge": 0.3443,
-        "paper_daily_carry_if_persistence_continues": 1.0328,
-        "gross_median_funding_spread_bps_per_8h": 28.9705,
+        "paper_profit_per_event_at_median_edge": 0.2943,
+        "paper_daily_carry_if_persistence_continues": 0.8829,
+        "gross_median_funding_spread_bps_per_8h": 24.972,
         "amortized_round_trip_cost_bps_per_8h": 1.4286,
         "amortized_adverse_basis_bps_per_8h": 0.0,
-        "net_median_funding_spread_bps_per_8h": 27.5419
+        "net_median_funding_spread_bps_per_8h": 23.5434
       },
       "500": {
         "total_budget": 500,
         "effective_capital_per_edge": 250.0,
-        "paper_profit_per_event_at_median_edge": 0.6885,
-        "paper_daily_carry_if_persistence_continues": 2.0656,
-        "gross_median_funding_spread_bps_per_8h": 28.9705,
+        "paper_profit_per_event_at_median_edge": 0.5886,
+        "paper_daily_carry_if_persistence_continues": 1.7658,
+        "gross_median_funding_spread_bps_per_8h": 24.972,
         "amortized_round_trip_cost_bps_per_8h": 1.4286,
         "amortized_adverse_basis_bps_per_8h": 0.0,
-        "net_median_funding_spread_bps_per_8h": 27.5419
+        "net_median_funding_spread_bps_per_8h": 23.5434
       },
       "1000": {
         "total_budget": 1000,
         "effective_capital_per_edge": 500.0,
-        "paper_profit_per_event_at_median_edge": 1.3771,
-        "paper_daily_carry_if_persistence_continues": 4.1313,
-        "gross_median_funding_spread_bps_per_8h": 28.9705,
+        "paper_profit_per_event_at_median_edge": 1.1772,
+        "paper_daily_carry_if_persistence_continues": 3.5315,
+        "gross_median_funding_spread_bps_per_8h": 24.972,
         "amortized_round_trip_cost_bps_per_8h": 1.4286,
         "amortized_adverse_basis_bps_per_8h": 0.0,
-        "net_median_funding_spread_bps_per_8h": 27.5419
+        "net_median_funding_spread_bps_per_8h": 23.5434
       }
     },
     "monthly_income_lens": {
@@ -399,47 +413,47 @@
       ],
       "by_budget": {
         "25": {
-          "paper_monthly_run_rate_if_persistence_continues": 3.1,
+          "paper_monthly_run_rate_if_persistence_continues": 2.65,
           "reaches_100_eur_month": false,
           "reaches_200_eur_month": false
         },
         "50": {
-          "paper_monthly_run_rate_if_persistence_continues": 6.2,
+          "paper_monthly_run_rate_if_persistence_continues": 5.3,
           "reaches_100_eur_month": false,
           "reaches_200_eur_month": false
         },
         "100": {
-          "paper_monthly_run_rate_if_persistence_continues": 12.39,
+          "paper_monthly_run_rate_if_persistence_continues": 10.6,
           "reaches_100_eur_month": false,
           "reaches_200_eur_month": false
         },
         "250": {
-          "paper_monthly_run_rate_if_persistence_continues": 30.98,
+          "paper_monthly_run_rate_if_persistence_continues": 26.49,
           "reaches_100_eur_month": false,
           "reaches_200_eur_month": false
         },
         "500": {
-          "paper_monthly_run_rate_if_persistence_continues": 61.97,
+          "paper_monthly_run_rate_if_persistence_continues": 52.97,
           "reaches_100_eur_month": false,
           "reaches_200_eur_month": false
         },
         "1000": {
-          "paper_monthly_run_rate_if_persistence_continues": 123.94,
+          "paper_monthly_run_rate_if_persistence_continues": 105.94,
           "reaches_100_eur_month": true,
           "reaches_200_eur_month": false
         }
       },
       "approx_total_capital_required_eur": {
-        "100": 806.87,
-        "200": 1613.74
+        "100": 943.86,
+        "200": 1887.72
       },
       "warning": "Linear scaling assumes the same edge, persistence, costs and capacity survive at larger size; this must be separately validated."
     }
   },
-  "best_planning_run_rate_eur_month_at_250": 30.98,
+  "best_planning_run_rate_eur_month_at_250": 26.49,
   "all_time_accepted_shadow_pnl_eur_not_monthly_comparable": 23.344964,
   "missing_proof": [
-    "another EUR 98.09 NET inside the same proof window"
+    "another EUR 97.95 NET inside the same proof window"
   ],
   "success_rule": "DEMONSTRATED only when a near-30-day chronological executable-shadow simulation with one EUR250 pool shows >=EUR100 NET after modeled costs, while respecting static venue pre-allocation, overlapping capital locks/release time, all KILLER gates, <=3 venues with the third materially justified, and <=60 measured human minutes/month.",
   "safety": "Research/shadow accounting only; no custody, signing, orders, transfers or live trading."
