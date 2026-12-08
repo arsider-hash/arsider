@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T08:51:49+00:00",
+  "generated_at_utc": "2026-12-08T11:16:12+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 735,
+      "snapshots": 736,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 735,
-      "consecutive_non_survivals": 735,
+      "insufficient": 736,
+      "consecutive_non_survivals": 736,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 735,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 736,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-08T08:48:07+00:00",
-      "last_latest_edge_bps": 50.5,
+      "last_seen_utc": "2026-12-08T11:12:31+00:00",
+      "last_latest_edge_bps": 48.5,
       "last_median_positive_edge_bps": 46.0,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-08T08:51:49+00:00"
+      "updated_at_utc": "2026-12-08T11:16:12+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -2089,27 +2089,28 @@
     "funding_spread|KORUUSDT": {
       "strategy": "funding_spread",
       "label": "KORUUSDT",
-      "snapshots": 42,
+      "snapshots": 43,
       "survives": 25,
-      "rejected": 9,
+      "rejected": 10,
       "insufficient": 8,
-      "consecutive_non_survivals": 9,
+      "consecutive_non_survivals": 10,
       "reason_counts": {
-        "4 observations; need at least 6": 8,
+        "4 observations; need at least 6": 9,
         "EUR 250 executable adverse basis=12.049 bps, recovery=4.78 funding periods; require <= 3.00": 1,
         "no matching executable-entry probe at EUR 250 for KORUUSDT short Bitget / long Gate": 6,
         "EUR 250 executable adverse basis=10.067 bps, recovery=4.77 funding periods; require <= 3.00": 1,
         "EUR 250 executable adverse basis=19.528 bps, recovery=8.17 funding periods; require <= 3.00": 1,
         "persistence=0.592; need at least 0.70": 1,
         "latest/median edge ratio=0.196; latest=0.660 bps/8h, median=3.360; require >= 0.25 to rule out sharp edge decay": 1,
-        "latest/median edge ratio=0.000; latest=0.000 bps/8h, median=31.378; require >= 0.25 to rule out sharp edge decay": 7,
-        "no matching executable-entry probe at EUR 250 for KORUUSDT long Bitget / short Gate": 7,
+        "latest/median edge ratio=0.000; latest=0.000 bps/8h, median=31.378; require >= 0.25 to rule out sharp edge decay": 8,
+        "no matching executable-entry probe at EUR 250 for KORUUSDT long Bitget / short Gate": 8,
         "candidate age 30963s": 1,
         "candidate age 38750s": 1,
         "candidate age 40664s": 1,
         "candidate age 50548s": 1,
         "candidate age 66382s": 1,
-        "candidate age 70717s": 1
+        "candidate age 70717s": 1,
+        "candidate age 79381s": 1
       },
       "last_verdict": "REJECTED",
       "last_seen_utc": "2026-12-07T13:13:11+00:00",
@@ -2117,12 +2118,12 @@
       "last_median_positive_edge_bps": 31.378,
       "last_persistence": 0.75,
       "last_reasons": [
-        "candidate age 70717s",
+        "candidate age 79381s",
         "4 observations; need at least 6",
         "latest/median edge ratio=0.000; latest=0.000 bps/8h, median=31.378; require >= 0.25 to rule out sharp edge decay",
         "no matching executable-entry probe at EUR 250 for KORUUSDT long Bitget / short Gate"
       ],
-      "updated_at_utc": "2026-12-08T08:51:49+00:00"
+      "updated_at_utc": "2026-12-08T11:16:12+00:00"
     },
     "funding_spread|WALUSDT": {
       "strategy": "funding_spread",
