@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T19:13:13+00:00",
+  "generated_at_utc": "2026-12-11T01:54:07+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 752,
+      "snapshots": 753,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 752,
-      "consecutive_non_survivals": 752,
+      "insufficient": 753,
+      "consecutive_non_survivals": 753,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 752,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 753,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-10T19:09:37+00:00",
-      "last_latest_edge_bps": 3.5,
-      "last_median_positive_edge_bps": 36.5,
-      "last_persistence": 0.9333,
+      "last_seen_utc": "2026-12-11T01:50:27+00:00",
+      "last_latest_edge_bps": 13.5,
+      "last_median_positive_edge_bps": 34.5,
+      "last_persistence": 0.9167,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-10T19:13:13+00:00"
+      "updated_at_utc": "2026-12-11T01:54:07+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3370,11 +3370,11 @@
     "funding_spread|ZETAUSDT": {
       "strategy": "funding_spread",
       "label": "ZETAUSDT",
-      "snapshots": 6,
+      "snapshots": 7,
       "survives": 0,
-      "rejected": 4,
+      "rejected": 5,
       "insufficient": 2,
-      "consecutive_non_survivals": 6,
+      "consecutive_non_survivals": 7,
       "reason_counts": {
         "persistence=0.409; need at least 0.70": 1,
         "latest funding direction matches 45% of independent basis buckets; require >= 50%": 1,
@@ -3386,21 +3386,21 @@
         "latest/median edge ratio=0.115; latest=7.216 bps/8h, median=62.608; require >= 0.25 to rule out sharp edge decay": 1,
         "persistence=0.632; need at least 0.70": 2,
         "candidate age 4835s": 1,
-        "no matching executable-entry probe at EUR 250 for ZETAUSDT short Bitget / long Gate": 2,
+        "no matching executable-entry probe at EUR 250 for ZETAUSDT short Bitget / long Gate": 3,
         "candidate age 35313s": 1,
-        "persistence=0.625; need at least 0.70": 1
+        "persistence=0.625; need at least 0.70": 1,
+        "candidate age 59367s": 1
       },
       "last_verdict": "REJECTED",
       "last_seen_utc": "2026-12-10T09:24:40+00:00",
       "last_latest_edge_bps": 50.08,
       "last_median_positive_edge_bps": 51.324,
-      "last_persistence": 0.625,
+      "last_persistence": 0.9091,
       "last_reasons": [
-        "candidate age 35313s",
-        "persistence=0.625; need at least 0.70",
+        "candidate age 59367s",
         "no matching executable-entry probe at EUR 250 for ZETAUSDT short Bitget / long Gate"
       ],
-      "updated_at_utc": "2026-12-10T19:13:13+00:00"
+      "updated_at_utc": "2026-12-11T01:54:07+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
