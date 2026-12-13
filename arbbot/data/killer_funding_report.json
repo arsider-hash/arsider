@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T02:37:37+00:00",
+  "generated_at_utc": "2026-12-13T02:49:25+00:00",
   "verdict": "REJECTED",
   "selected": {
     "key": "funding_spread|EVAAUSDT",
@@ -13,11 +13,11 @@
     "median_positive_edge_bps": 106.698,
     "p90_positive_edge_bps": 127.85,
     "max_edge_bps": 138.298,
-    "latest_edge_bps": 5.258,
+    "latest_edge_bps": 4.204,
     "research_score": 92.67,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-13T02:33:03+00:00",
-    "latest_age_seconds": 113.4,
+    "last_seen_utc": "2026-12-13T02:44:59+00:00",
+    "latest_age_seconds": 107.0,
     "current_signal_fresh": true,
     "current_direction_stability": 0.8667,
     "current_direction_observations": 13,
@@ -168,7 +168,7 @@
       "check": "freshness",
       "status": "PASS",
       "severity": "hard",
-      "detail": "candidate age 275s"
+      "detail": "candidate age 266s"
     },
     {
       "check": "sample_presence",
@@ -192,7 +192,7 @@
       "check": "latest_edge_sign",
       "status": "PASS",
       "severity": "soft",
-      "detail": "latest_edge_bps=5.2580"
+      "detail": "latest_edge_bps=4.2040"
     },
     {
       "check": "economic_relevance",
@@ -204,7 +204,7 @@
       "check": "funding_regime_decay",
       "status": "INSUFFICIENT",
       "severity": "hard",
-      "detail": "latest/median edge ratio=0.049; latest=5.258 bps/8h, median=106.698; require >= 0.25 to rule out sharp edge decay"
+      "detail": "latest/median edge ratio=0.039; latest=4.204 bps/8h, median=106.698; require >= 0.25 to rule out sharp edge decay"
     },
     {
       "check": "funding_basis_persistence",
@@ -222,7 +222,7 @@
       "check": "funding_executable_entry",
       "status": "FAIL",
       "severity": "hard",
-      "detail": "EUR 250 executable adverse basis=97.115 bps, recovery=18.47 funding periods; require <= 3.00"
+      "detail": "EUR 250 executable adverse basis=94.132 bps, recovery=22.39 funding periods; require <= 3.00"
     },
     {
       "check": "shadow_evidence",
@@ -232,10 +232,10 @@
     }
   ],
   "hard_failures": [
-    "EUR 250 executable adverse basis=97.115 bps, recovery=18.47 funding periods; require <= 3.00"
+    "EUR 250 executable adverse basis=94.132 bps, recovery=22.39 funding periods; require <= 3.00"
   ],
   "insufficient_evidence": [
-    "latest/median edge ratio=0.049; latest=5.258 bps/8h, median=106.698; require >= 0.25 to rule out sharp edge decay"
+    "latest/median edge ratio=0.039; latest=4.204 bps/8h, median=106.698; require >= 0.25 to rule out sharp edge decay"
   ],
   "policy": {
     "max_staleness_seconds": 900,
