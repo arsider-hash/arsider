@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T17:30:18+00:00",
+  "generated_at_utc": "2026-12-13T23:17:45+00:00",
   "verdict": "SURVIVES_KILLER",
   "selected": {
     "key": "funding_spread|BTWUSDT",
@@ -13,11 +13,11 @@
     "median_positive_edge_bps": 50.072,
     "p90_positive_edge_bps": 84.608,
     "max_edge_bps": 92.64,
-    "latest_edge_bps": 84.608,
+    "latest_edge_bps": 66.392,
     "research_score": 89.69,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-13T17:25:41+00:00",
-    "latest_age_seconds": 115.3,
+    "last_seen_utc": "2026-12-13T23:13:37+00:00",
+    "latest_age_seconds": 89.8,
     "current_signal_fresh": true,
     "current_direction_stability": 0.8125,
     "current_direction_observations": 13,
@@ -168,7 +168,7 @@
       "check": "freshness",
       "status": "PASS",
       "severity": "hard",
-      "detail": "candidate age 277s"
+      "detail": "candidate age 248s"
     },
     {
       "check": "sample_presence",
@@ -192,7 +192,7 @@
       "check": "latest_edge_sign",
       "status": "PASS",
       "severity": "soft",
-      "detail": "latest_edge_bps=84.6080"
+      "detail": "latest_edge_bps=66.3920"
     },
     {
       "check": "economic_relevance",
@@ -204,7 +204,7 @@
       "check": "funding_regime_decay",
       "status": "PASS",
       "severity": "hard",
-      "detail": "latest/median edge ratio=1.690; latest=84.608 bps/8h, median=50.072; require >= 0.25 to rule out sharp edge decay"
+      "detail": "latest/median edge ratio=1.326; latest=66.392 bps/8h, median=50.072; require >= 0.25 to rule out sharp edge decay"
     },
     {
       "check": "funding_basis_persistence",
