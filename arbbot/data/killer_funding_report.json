@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T11:04:08+00:00",
+  "generated_at_utc": "2026-12-14T21:57:09+00:00",
   "verdict": "SURVIVES_KILLER",
   "selected": {
     "key": "funding_spread|BTWUSDT",
@@ -13,11 +13,11 @@
     "median_positive_edge_bps": 56.917,
     "p90_positive_edge_bps": 84.608,
     "max_edge_bps": 92.64,
-    "latest_edge_bps": 64.556,
+    "latest_edge_bps": 47.754,
     "research_score": 100.0,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-14T10:59:31+00:00",
-    "latest_age_seconds": 116.6,
+    "last_seen_utc": "2026-12-14T21:52:44+00:00",
+    "latest_age_seconds": 105.8,
     "current_signal_fresh": true,
     "current_direction_stability": 1.0,
     "current_direction_observations": 16,
@@ -39,7 +39,7 @@
       "min_observations": 4,
       "evidence_sufficient": true,
       "median_adverse_basis_bps": 0.0,
-      "median_aligned_basis_bps": 81.2736,
+      "median_aligned_basis_bps": 74.0421,
       "amortized_adverse_basis_bps_per_8h": 0.0
     },
     "capital_utilisation": 0.5,
@@ -168,7 +168,7 @@
       "check": "freshness",
       "status": "PASS",
       "severity": "hard",
-      "detail": "candidate age 278s"
+      "detail": "candidate age 265s"
     },
     {
       "check": "sample_presence",
@@ -192,7 +192,7 @@
       "check": "latest_edge_sign",
       "status": "PASS",
       "severity": "soft",
-      "detail": "latest_edge_bps=64.5560"
+      "detail": "latest_edge_bps=47.7540"
     },
     {
       "check": "economic_relevance",
@@ -204,13 +204,13 @@
       "check": "funding_regime_decay",
       "status": "PASS",
       "severity": "hard",
-      "detail": "latest/median edge ratio=1.134; latest=64.556 bps/8h, median=56.917; require >= 0.25 to rule out sharp edge decay"
+      "detail": "latest/median edge ratio=0.839; latest=47.754 bps/8h, median=56.917; require >= 0.25 to rule out sharp edge decay"
     },
     {
       "check": "funding_basis_persistence",
       "status": "PASS",
       "severity": "hard",
-      "detail": "16 independent 15m buckets; median adverse basis costs 0.00 funding periods; median aligned basis=81.274 bps"
+      "detail": "16 independent 15m buckets; median adverse basis costs 0.00 funding periods; median aligned basis=74.042 bps"
     },
     {
       "check": "funding_direction_stability",
