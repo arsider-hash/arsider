@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T16:19:40+00:00",
+  "generated_at_utc": "2026-12-17T16:32:00+00:00",
   "verdict": "INSUFFICIENT_EVIDENCE",
   "selected": {
     "key": "stable_dislocation|FDUSD:Binance",
@@ -7,21 +7,21 @@
     "label": "FDUSD:Binance",
     "direction": "below peg",
     "venue": "Binance",
-    "observations": 21,
+    "observations": 22,
     "positive_observations": 19,
-    "persistence": 0.9048,
+    "persistence": 0.8636,
     "median_positive_edge_bps": 39.5,
     "p90_positive_edge_bps": 43.5,
     "max_edge_bps": 44.5,
     "latest_edge_bps": 4.5,
-    "research_score": 94.76,
+    "research_score": 92.5,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-17T16:15:59+00:00",
-    "latest_age_seconds": 59.7,
+    "last_seen_utc": "2026-12-17T16:28:17+00:00",
+    "latest_age_seconds": 61.4,
     "current_signal_fresh": true,
     "capital_utilisation": 1.0,
-    "capital_efficiency_score": 85.74,
-    "economic_relevance_score": 85.74,
+    "capital_efficiency_score": 79.88,
+    "economic_relevance_score": 79.88,
     "economic_relevance": {
       "reference_budget_eur": 250,
       "reference_basis": "paper_profit_per_event_at_median_edge",
@@ -78,13 +78,13 @@
       "check": "freshness",
       "status": "PASS",
       "severity": "hard",
-      "detail": "candidate age 221s"
+      "detail": "candidate age 223s"
     },
     {
       "check": "sample_presence",
       "status": "PASS",
       "severity": "hard",
-      "detail": "21 observations; need at least 6"
+      "detail": "22 observations; need at least 6"
     },
     {
       "check": "positive_edge_evidence",
@@ -96,7 +96,7 @@
       "check": "persistence",
       "status": "PASS",
       "severity": "hard",
-      "detail": "persistence=0.905; need at least 0.70"
+      "detail": "persistence=0.864; need at least 0.70"
     },
     {
       "check": "latest_edge_sign",
@@ -108,7 +108,7 @@
       "check": "economic_relevance",
       "status": "PASS",
       "severity": "soft",
-      "detail": "economic_relevance_score=85.74"
+      "detail": "economic_relevance_score=79.88"
     },
     {
       "check": "burst_validation",
