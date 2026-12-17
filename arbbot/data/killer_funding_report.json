@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T14:43:23+00:00",
+  "generated_at_utc": "2026-12-17T16:19:39+00:00",
   "verdict": "REJECTED",
   "selected": {
     "key": "funding_spread|BTWUSDT",
@@ -15,10 +15,10 @@
     "max_edge_bps": 63.986,
     "latest_edge_bps": 27.866,
     "research_score": 100.0,
-    "classification": "strong_watch",
+    "classification": "noise",
     "last_seen_utc": "2026-12-17T14:38:50+00:00",
-    "latest_age_seconds": 113.1,
-    "current_signal_fresh": true,
+    "latest_age_seconds": 5888.7,
+    "current_signal_fresh": false,
     "current_direction_stability": 1.0,
     "current_direction_observations": 25,
     "direction_stability_required_for_watch": 0.5,
@@ -166,9 +166,9 @@
   "checks": [
     {
       "check": "freshness",
-      "status": "PASS",
+      "status": "FAIL",
       "severity": "hard",
-      "detail": "candidate age 273s"
+      "detail": "candidate age 6050s"
     },
     {
       "check": "sample_presence",
@@ -220,9 +220,9 @@
     },
     {
       "check": "funding_executable_entry",
-      "status": "FAIL",
+      "status": "INSUFFICIENT",
       "severity": "hard",
-      "detail": "EUR 250 executable adverse basis=135.295 bps, recovery=4.86 funding periods; require <= 3.00"
+      "detail": "no matching executable-entry probe at EUR 250 for BTWUSDT long Bitget / short Gate"
     },
     {
       "check": "shadow_evidence",
@@ -232,9 +232,11 @@
     }
   ],
   "hard_failures": [
-    "EUR 250 executable adverse basis=135.295 bps, recovery=4.86 funding periods; require <= 3.00"
+    "candidate age 6050s"
   ],
-  "insufficient_evidence": [],
+  "insufficient_evidence": [
+    "no matching executable-entry probe at EUR 250 for BTWUSDT long Bitget / short Gate"
+  ],
   "policy": {
     "max_staleness_seconds": 900,
     "min_candidate_observations": 6,
