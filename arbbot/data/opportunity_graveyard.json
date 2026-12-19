@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T17:46:21+00:00",
+  "generated_at_utc": "2026-12-19T18:55:16+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -3363,11 +3363,11 @@
     "funding_spread|EVAAUSDT": {
       "strategy": "funding_spread",
       "label": "EVAAUSDT",
-      "snapshots": 27,
-      "survives": 4,
+      "snapshots": 28,
+      "survives": 5,
       "rejected": 5,
       "insufficient": 18,
-      "consecutive_non_survivals": 5,
+      "consecutive_non_survivals": 0,
       "reason_counts": {
         "persistence=0.615; need at least 0.70": 1,
         "persistence=0.625; need at least 0.70": 1,
@@ -3404,15 +3404,13 @@
         "EUR 250 executable adverse basis=94.132 bps, recovery=22.39 funding periods; require <= 3.00": 1,
         "latest/median edge ratio=0.039; latest=4.204 bps/8h, median=106.698; require >= 0.25 to rule out sharp edge decay": 1
       },
-      "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-19T17:41:52+00:00",
-      "last_latest_edge_bps": 16.1,
-      "last_median_positive_edge_bps": 38.555,
-      "last_persistence": 0.8,
-      "last_reasons": [
-        "5 observations; need at least 6"
-      ],
-      "updated_at_utc": "2026-12-19T17:46:21+00:00"
+      "last_verdict": "SURVIVES_KILLER",
+      "last_seen_utc": "2026-12-19T18:51:07+00:00",
+      "last_latest_edge_bps": 12.52,
+      "last_median_positive_edge_bps": 38.49,
+      "last_persistence": 0.8333,
+      "last_reasons": [],
+      "updated_at_utc": "2026-12-19T18:55:16+00:00"
     },
     "funding_spread|ZETAUSDT": {
       "strategy": "funding_spread",
