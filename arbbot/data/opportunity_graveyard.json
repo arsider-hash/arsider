@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T10:42:51+00:00",
+  "generated_at_utc": "2026-12-19T11:17:57+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 800,
+      "snapshots": 801,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 800,
-      "consecutive_non_survivals": 800,
+      "insufficient": 801,
+      "consecutive_non_survivals": 801,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 800,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 801,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-19T10:39:17+00:00",
+      "last_seen_utc": "2026-12-19T11:14:15+00:00",
       "last_latest_edge_bps": 11.5,
       "last_median_positive_edge_bps": 12.5,
-      "last_persistence": 0.8889,
+      "last_persistence": 0.8919,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-19T10:42:51+00:00"
+      "updated_at_utc": "2026-12-19T11:17:57+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -2852,11 +2852,11 @@
     "funding_spread|INITUSDT": {
       "strategy": "funding_spread",
       "label": "INITUSDT",
-      "snapshots": 49,
+      "snapshots": 50,
       "survives": 15,
       "rejected": 23,
-      "insufficient": 11,
-      "consecutive_non_survivals": 7,
+      "insufficient": 12,
+      "consecutive_non_survivals": 8,
       "reason_counts": {
         "persistence=0.316; need at least 0.70": 2,
         "latest funding direction matches 32% of independent basis buckets; require >= 50%": 2,
@@ -2897,17 +2897,18 @@
         "candidate age 110818s": 1,
         "candidate age 113234s": 1,
         "candidate age 153397s": 1,
-        "persistence=0.688; need at least 0.70": 1
+        "persistence=0.688; need at least 0.70": 1,
+        "persistence=0.697; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-19T10:38:47+00:00",
-      "last_latest_edge_bps": 17.058,
-      "last_median_positive_edge_bps": 6.827,
-      "last_persistence": 0.6875,
+      "last_seen_utc": "2026-12-19T11:13:28+00:00",
+      "last_latest_edge_bps": 17.02,
+      "last_median_positive_edge_bps": 7.456,
+      "last_persistence": 0.697,
       "last_reasons": [
-        "persistence=0.688; need at least 0.70"
+        "persistence=0.697; need at least 0.70"
       ],
-      "updated_at_utc": "2026-12-19T10:42:51+00:00"
+      "updated_at_utc": "2026-12-19T11:17:57+00:00"
     },
     "funding_spread|ARIAUSDT": {
       "strategy": "funding_spread",
