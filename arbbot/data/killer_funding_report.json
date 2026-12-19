@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T14:34:24+00:00",
+  "generated_at_utc": "2026-12-19T15:53:36+00:00",
   "verdict": "INSUFFICIENT_EVIDENCE",
   "selected": {
     "key": "funding_spread|OUSDT",
@@ -13,11 +13,11 @@
     "median_positive_edge_bps": 25.508,
     "p90_positive_edge_bps": 84.7,
     "max_edge_bps": 177.192,
-    "latest_edge_bps": 14.056,
+    "latest_edge_bps": 12.888,
     "research_score": 67.23,
     "classification": "noise",
-    "last_seen_utc": "2026-12-19T14:30:20+00:00",
-    "latest_age_seconds": 87.5,
+    "last_seen_utc": "2026-12-19T15:49:32+00:00",
+    "latest_age_seconds": 86.2,
     "current_signal_fresh": true,
     "current_direction_stability": 0.4468,
     "current_direction_observations": 21,
@@ -192,7 +192,7 @@
       "check": "latest_edge_sign",
       "status": "PASS",
       "severity": "soft",
-      "detail": "latest_edge_bps=14.0560"
+      "detail": "latest_edge_bps=12.8880"
     },
     {
       "check": "economic_relevance",
@@ -204,7 +204,7 @@
       "check": "funding_regime_decay",
       "status": "PASS",
       "severity": "hard",
-      "detail": "latest/median edge ratio=0.551; latest=14.056 bps/8h, median=25.508; require >= 0.25 to rule out sharp edge decay"
+      "detail": "latest/median edge ratio=0.505; latest=12.888 bps/8h, median=25.508; require >= 0.25 to rule out sharp edge decay"
     },
     {
       "check": "funding_basis_persistence",
@@ -222,7 +222,7 @@
       "check": "funding_executable_entry",
       "status": "PASS",
       "severity": "hard",
-      "detail": "EUR 250 executable adverse basis=15.185 bps, recovery=1.08 funding periods; require <= 3.00"
+      "detail": "EUR 250 executable adverse basis=28.647 bps, recovery=2.22 funding periods; require <= 3.00"
     },
     {
       "check": "shadow_evidence",
