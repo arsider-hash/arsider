@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T22:49:55+00:00",
+  "generated_at_utc": "2026-12-19T23:00:44+00:00",
   "verdict": "SURVIVES_KILLER",
   "selected": {
     "key": "funding_spread|BTWUSDT",
@@ -13,11 +13,11 @@
     "median_positive_edge_bps": 393.46,
     "p90_positive_edge_bps": 486.776,
     "max_edge_bps": 567.256,
-    "latest_edge_bps": 485.24,
+    "latest_edge_bps": 466.822,
     "research_score": 91.67,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-19T22:45:32+00:00",
-    "latest_age_seconds": 103.7,
+    "last_seen_utc": "2026-12-19T22:56:38+00:00",
+    "latest_age_seconds": 87.3,
     "current_signal_fresh": true,
     "current_direction_stability": 1.0,
     "current_direction_observations": 7,
@@ -168,7 +168,7 @@
       "check": "freshness",
       "status": "PASS",
       "severity": "hard",
-      "detail": "candidate age 264s"
+      "detail": "candidate age 246s"
     },
     {
       "check": "sample_presence",
@@ -192,7 +192,7 @@
       "check": "latest_edge_sign",
       "status": "PASS",
       "severity": "soft",
-      "detail": "latest_edge_bps=485.2400"
+      "detail": "latest_edge_bps=466.8220"
     },
     {
       "check": "economic_relevance",
@@ -204,7 +204,7 @@
       "check": "funding_regime_decay",
       "status": "PASS",
       "severity": "hard",
-      "detail": "latest/median edge ratio=1.233; latest=485.240 bps/8h, median=393.460; require >= 0.25 to rule out sharp edge decay"
+      "detail": "latest/median edge ratio=1.186; latest=466.822 bps/8h, median=393.460; require >= 0.25 to rule out sharp edge decay"
     },
     {
       "check": "funding_basis_persistence",
@@ -222,7 +222,7 @@
       "check": "funding_executable_entry",
       "status": "PASS",
       "severity": "hard",
-      "detail": "EUR 250 executable adverse basis=452.541 bps, recovery=0.93 funding periods; require <= 3.00"
+      "detail": "EUR 250 executable adverse basis=448.019 bps, recovery=0.96 funding periods; require <= 3.00"
     },
     {
       "check": "shadow_evidence",
