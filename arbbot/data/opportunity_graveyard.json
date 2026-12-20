@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T05:33:35+00:00",
+  "generated_at_utc": "2026-12-20T07:11:44+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -350,11 +350,11 @@
     "funding_spread|BTWUSDT": {
       "strategy": "funding_spread",
       "label": "BTWUSDT",
-      "snapshots": 127,
+      "snapshots": 128,
       "survives": 48,
-      "rejected": 62,
+      "rejected": 63,
       "insufficient": 17,
-      "consecutive_non_survivals": 4,
+      "consecutive_non_survivals": 5,
       "reason_counts": {
         "candidate age 169391s": 1,
         "4 independent 15m buckets; median adverse basis costs 3.24 funding periods; median aligned basis=-19.157 bps": 1,
@@ -448,18 +448,20 @@
         "EUR 250 executable adverse basis=264.063 bps, recovery=17.13 funding periods; require <= 3.00": 1,
         "latest/median edge ratio=0.042; latest=15.416 bps/8h, median=363.555; require >= 0.25 to rule out sharp edge decay": 1,
         "EUR 250 executable adverse basis=320.732 bps, recovery=4.52 funding periods; require <= 3.00": 1,
-        "latest/median edge ratio=0.199; latest=71.022 bps/8h, median=356.712; require >= 0.25 to rule out sharp edge decay": 1
+        "latest/median edge ratio=0.199; latest=71.022 bps/8h, median=356.712; require >= 0.25 to rule out sharp edge decay": 1,
+        "EUR 250 executable adverse basis=219.540 bps, recovery=17.09 funding periods; require <= 3.00": 1,
+        "latest/median edge ratio=0.045; latest=12.848 bps/8h, median=288.477; require >= 0.25 to rule out sharp edge decay": 1
       },
       "last_verdict": "REJECTED",
-      "last_seen_utc": "2026-12-20T05:31:48+00:00",
-      "last_latest_edge_bps": 71.022,
-      "last_median_positive_edge_bps": 356.712,
+      "last_seen_utc": "2026-12-20T07:09:53+00:00",
+      "last_latest_edge_bps": 12.848,
+      "last_median_positive_edge_bps": 288.477,
       "last_persistence": 1.0,
       "last_reasons": [
-        "EUR 250 executable adverse basis=320.732 bps, recovery=4.52 funding periods; require <= 3.00",
-        "latest/median edge ratio=0.199; latest=71.022 bps/8h, median=356.712; require >= 0.25 to rule out sharp edge decay"
+        "EUR 250 executable adverse basis=219.540 bps, recovery=17.09 funding periods; require <= 3.00",
+        "latest/median edge ratio=0.045; latest=12.848 bps/8h, median=288.477; require >= 0.25 to rule out sharp edge decay"
       ],
-      "updated_at_utc": "2026-12-20T05:33:35+00:00"
+      "updated_at_utc": "2026-12-20T07:11:44+00:00"
     },
     "funding_spread|STEEMUSDT": {
       "strategy": "funding_spread",
