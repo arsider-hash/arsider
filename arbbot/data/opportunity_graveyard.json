@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T21:34:22+00:00",
+  "generated_at_utc": "2026-12-22T23:27:28+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 816,
+      "snapshots": 817,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 816,
-      "consecutive_non_survivals": 816,
+      "insufficient": 817,
+      "consecutive_non_survivals": 817,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 816,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 817,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-22T21:30:41+00:00",
-      "last_latest_edge_bps": 13.5,
+      "last_seen_utc": "2026-12-22T23:23:54+00:00",
+      "last_latest_edge_bps": 11.5,
       "last_median_positive_edge_bps": 14.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-22T21:34:22+00:00"
+      "updated_at_utc": "2026-12-22T23:27:28+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3523,6 +3523,29 @@
         "no matching executable-entry probe at EUR 250 for RIVERUSDT long Bitget / short Gate"
       ],
       "updated_at_utc": "2026-12-22T16:15:08+00:00"
+    },
+    "funding_spread|USELESSUSDT": {
+      "strategy": "funding_spread",
+      "label": "USELESSUSDT",
+      "snapshots": 1,
+      "survives": 0,
+      "rejected": 1,
+      "insufficient": 0,
+      "consecutive_non_survivals": 1,
+      "reason_counts": {
+        "candidate age 135769s": 1,
+        "no matching executable-entry probe at EUR 250 for USELESSUSDT short Bitget / long Gate": 1
+      },
+      "last_verdict": "REJECTED",
+      "last_seen_utc": "2026-12-21T09:44:39+00:00",
+      "last_latest_edge_bps": 9.36,
+      "last_median_positive_edge_bps": 7.413,
+      "last_persistence": 1.0,
+      "last_reasons": [
+        "candidate age 135769s",
+        "no matching executable-entry probe at EUR 250 for USELESSUSDT short Bitget / long Gate"
+      ],
+      "updated_at_utc": "2026-12-22T23:27:28+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
