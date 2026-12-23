@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T17:44:38+00:00",
+  "generated_at_utc": "2026-12-23T20:39:17+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 827,
+      "snapshots": 828,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 827,
-      "consecutive_non_survivals": 827,
+      "insufficient": 828,
+      "consecutive_non_survivals": 828,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 827,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 828,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-23T17:40:58+00:00",
+      "last_seen_utc": "2026-12-23T20:35:43+00:00",
       "last_latest_edge_bps": 14.5,
       "last_median_positive_edge_bps": 14.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-23T17:44:38+00:00"
+      "updated_at_utc": "2026-12-23T20:39:17+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -2872,17 +2872,17 @@
     "funding_spread|INITUSDT": {
       "strategy": "funding_spread",
       "label": "INITUSDT",
-      "snapshots": 75,
+      "snapshots": 76,
       "survives": 35,
       "rejected": 27,
-      "insufficient": 13,
-      "consecutive_non_survivals": 4,
+      "insufficient": 14,
+      "consecutive_non_survivals": 5,
       "reason_counts": {
         "persistence=0.316; need at least 0.70": 2,
         "latest funding direction matches 32% of independent basis buckets; require >= 50%": 2,
         "persistence=0.350; need at least 0.70": 1,
         "latest funding direction matches 35% of independent basis buckets; require >= 50%": 1,
-        "persistence=0.667; need at least 0.70": 1,
+        "persistence=0.667; need at least 0.70": 2,
         "persistence=0.682; need at least 0.70": 1,
         "persistence=0.696; need at least 0.70": 1,
         "latest/median edge ratio=0.218; latest=28.720 bps/8h, median=132.045; require >= 0.25 to rule out sharp edge decay": 1,
@@ -2929,16 +2929,15 @@
         "EUR 250 executable adverse basis=412.143 bps, recovery=3.35 funding periods; require <= 3.00": 1,
         "persistence=0.633; need at least 0.70": 1
       },
-      "last_verdict": "REJECTED",
-      "last_seen_utc": "2026-12-23T17:40:08+00:00",
-      "last_latest_edge_bps": 123.08,
-      "last_median_positive_edge_bps": 65.116,
-      "last_persistence": 0.6333,
+      "last_verdict": "INSUFFICIENT_EVIDENCE",
+      "last_seen_utc": "2026-12-23T20:35:10+00:00",
+      "last_latest_edge_bps": 207.21,
+      "last_median_positive_edge_bps": 67.438,
+      "last_persistence": 0.6667,
       "last_reasons": [
-        "EUR 250 executable adverse basis=412.143 bps, recovery=3.35 funding periods; require <= 3.00",
-        "persistence=0.633; need at least 0.70"
+        "persistence=0.667; need at least 0.70"
       ],
-      "updated_at_utc": "2026-12-23T17:44:38+00:00"
+      "updated_at_utc": "2026-12-23T20:39:17+00:00"
     },
     "funding_spread|ARIAUSDT": {
       "strategy": "funding_spread",
