@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T21:14:33+00:00",
+  "generated_at_utc": "2026-12-23T22:35:23+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -2872,11 +2872,11 @@
     "funding_spread|INITUSDT": {
       "strategy": "funding_spread",
       "label": "INITUSDT",
-      "snapshots": 77,
-      "survives": 35,
+      "snapshots": 78,
+      "survives": 36,
       "rejected": 27,
       "insufficient": 15,
-      "consecutive_non_survivals": 6,
+      "consecutive_non_survivals": 0,
       "reason_counts": {
         "persistence=0.316; need at least 0.70": 2,
         "latest funding direction matches 32% of independent basis buckets; require >= 50%": 2,
@@ -2930,15 +2930,13 @@
         "persistence=0.633; need at least 0.70": 1,
         "persistence=0.677; need at least 0.70": 1
       },
-      "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-23T21:10:05+00:00",
-      "last_latest_edge_bps": 258.054,
-      "last_median_positive_edge_bps": 69.76,
-      "last_persistence": 0.6774,
-      "last_reasons": [
-        "persistence=0.677; need at least 0.70"
-      ],
-      "updated_at_utc": "2026-12-23T21:14:33+00:00"
+      "last_verdict": "SURVIVES_KILLER",
+      "last_seen_utc": "2026-12-23T22:30:59+00:00",
+      "last_latest_edge_bps": 254.632,
+      "last_median_positive_edge_bps": 79.991,
+      "last_persistence": 0.7273,
+      "last_reasons": [],
+      "updated_at_utc": "2026-12-23T22:35:23+00:00"
     },
     "funding_spread|ARIAUSDT": {
       "strategy": "funding_spread",
