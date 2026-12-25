@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T09:39:30+00:00",
+  "generated_at_utc": "2026-12-25T10:20:01+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 850,
+      "snapshots": 851,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 850,
-      "consecutive_non_survivals": 850,
+      "insufficient": 851,
+      "consecutive_non_survivals": 851,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 850,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 851,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-25T09:35:56+00:00",
-      "last_latest_edge_bps": 18.5,
+      "last_seen_utc": "2026-12-25T10:16:28+00:00",
+      "last_latest_edge_bps": 16.5,
       "last_median_positive_edge_bps": 16.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-25T09:39:30+00:00"
+      "updated_at_utc": "2026-12-25T10:20:01+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -2872,11 +2872,11 @@
     "funding_spread|INITUSDT": {
       "strategy": "funding_spread",
       "label": "INITUSDT",
-      "snapshots": 99,
+      "snapshots": 100,
       "survives": 36,
-      "rejected": 48,
+      "rejected": 49,
       "insufficient": 15,
-      "consecutive_non_survivals": 21,
+      "consecutive_non_survivals": 22,
       "reason_counts": {
         "persistence=0.316; need at least 0.70": 2,
         "latest funding direction matches 32% of independent basis buckets; require >= 50%": 2,
@@ -2968,18 +2968,20 @@
         "39 independent 15m buckets; median adverse basis costs 7.36 funding periods; median aligned basis=-1152.838 bps": 1,
         "EUR 250 executable adverse basis=1351.133 bps, recovery=8.69 funding periods; require <= 3.00": 1,
         "41 independent 15m buckets; median adverse basis costs 7.27 funding periods; median aligned basis=-1184.453 bps": 1,
-        "EUR 250 executable adverse basis=1358.557 bps, recovery=7.28 funding periods; require <= 3.00": 1
+        "EUR 250 executable adverse basis=1358.557 bps, recovery=7.28 funding periods; require <= 3.00": 1,
+        "42 independent 15m buckets; median adverse basis costs 7.32 funding periods; median aligned basis=-1194.665 bps": 1,
+        "EUR 250 executable adverse basis=1609.421 bps, recovery=10.79 funding periods; require <= 3.00": 1
       },
       "last_verdict": "REJECTED",
-      "last_seen_utc": "2026-12-25T09:35:19+00:00",
-      "last_latest_edge_bps": 186.57,
-      "last_median_positive_edge_bps": 126.96,
+      "last_seen_utc": "2026-12-25T10:15:54+00:00",
+      "last_latest_edge_bps": 149.13,
+      "last_median_positive_edge_bps": 127.0,
       "last_persistence": 1.0,
       "last_reasons": [
-        "41 independent 15m buckets; median adverse basis costs 7.27 funding periods; median aligned basis=-1184.453 bps",
-        "EUR 250 executable adverse basis=1358.557 bps, recovery=7.28 funding periods; require <= 3.00"
+        "42 independent 15m buckets; median adverse basis costs 7.32 funding periods; median aligned basis=-1194.665 bps",
+        "EUR 250 executable adverse basis=1609.421 bps, recovery=10.79 funding periods; require <= 3.00"
       ],
-      "updated_at_utc": "2026-12-25T09:39:30+00:00"
+      "updated_at_utc": "2026-12-25T10:20:01+00:00"
     },
     "funding_spread|ARIAUSDT": {
       "strategy": "funding_spread",
