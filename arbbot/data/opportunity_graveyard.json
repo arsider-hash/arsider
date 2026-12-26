@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T15:27:18+00:00",
+  "generated_at_utc": "2026-12-26T16:19:11+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 870,
+      "snapshots": 871,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 870,
-      "consecutive_non_survivals": 870,
+      "insufficient": 871,
+      "consecutive_non_survivals": 871,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 870,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 871,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-26T15:23:44+00:00",
+      "last_seen_utc": "2026-12-26T16:15:41+00:00",
       "last_latest_edge_bps": 15.5,
       "last_median_positive_edge_bps": 15.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-26T15:27:18+00:00"
+      "updated_at_utc": "2026-12-26T16:19:11+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3675,6 +3675,29 @@
         "no matching executable-entry probe at EUR 250 for DIAUSDT long Bitget / short Gate"
       ],
       "updated_at_utc": "2026-12-26T08:43:34+00:00"
+    },
+    "funding_spread|MOVEUSDT": {
+      "strategy": "funding_spread",
+      "label": "MOVEUSDT",
+      "snapshots": 1,
+      "survives": 0,
+      "rejected": 0,
+      "insufficient": 1,
+      "consecutive_non_survivals": 1,
+      "reason_counts": {
+        "5 observations; need at least 6": 1,
+        "persistence=0.600; need at least 0.70": 1
+      },
+      "last_verdict": "INSUFFICIENT_EVIDENCE",
+      "last_seen_utc": "2026-12-26T16:15:07+00:00",
+      "last_latest_edge_bps": 32.336,
+      "last_median_positive_edge_bps": 32.336,
+      "last_persistence": 0.6,
+      "last_reasons": [
+        "5 observations; need at least 6",
+        "persistence=0.600; need at least 0.70"
+      ],
+      "updated_at_utc": "2026-12-26T16:19:11+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
