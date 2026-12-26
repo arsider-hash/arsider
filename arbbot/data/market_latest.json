@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T16:15:41+00:00",
+  "generated_at_utc": "2026-12-26T18:53:43+00:00",
   "mode": "paper_read_only",
   "errors": [
     "cross_exchange_spot: HTTP Error 403: Forbidden",
@@ -7,7 +7,7 @@
   ],
   "candidate_count": 1,
   "best": {
-    "timestamp_utc": "2026-12-26T16:15:41+00:00",
+    "timestamp_utc": "2026-12-26T18:53:43+00:00",
     "strategy": "stable_dislocation",
     "key": "FDUSD:Binance",
     "asset": "FDUSD",
@@ -16,12 +16,12 @@
     "gross_bps": "15.500000",
     "stressed_bps": "15.500000",
     "candidate": "YES",
-    "capacity_usdt_est": "16221.63",
+    "capacity_usdt_est": "14953.54",
     "detail_json": "{\"mid\":0.9984500000000001,\"note\":\"Peg deviation is a research signal; redemption, venue and issuer risks matter.\",\"signed_deviation_bps\":-15.499999999999403,\"watch_threshold_bps\":10.0}"
   },
   "rows": [
     {
-      "timestamp_utc": "2026-12-26T16:15:41+00:00",
+      "timestamp_utc": "2026-12-26T18:53:43+00:00",
       "strategy": "stable_dislocation",
       "key": "FDUSD:Binance",
       "asset": "FDUSD",
@@ -30,11 +30,11 @@
       "gross_bps": "15.500000",
       "stressed_bps": "15.500000",
       "candidate": "YES",
-      "capacity_usdt_est": "16221.63",
+      "capacity_usdt_est": "14953.54",
       "detail_json": "{\"mid\":0.9984500000000001,\"note\":\"Peg deviation is a research signal; redemption, venue and issuer risks matter.\",\"signed_deviation_bps\":-15.499999999999403,\"watch_threshold_bps\":10.0}"
     },
     {
-      "timestamp_utc": "2026-12-26T16:15:41+00:00",
+      "timestamp_utc": "2026-12-26T18:53:43+00:00",
       "strategy": "stable_dislocation",
       "key": "USDC:Binance",
       "asset": "USDC",
@@ -43,59 +43,59 @@
       "gross_bps": "7.550000",
       "stressed_bps": "7.550000",
       "candidate": "NO",
-      "capacity_usdt_est": "266494.72",
+      "capacity_usdt_est": "114374.86",
       "detail_json": "{\"mid\":1.000755,\"note\":\"Peg deviation is a research signal; redemption, venue and issuer risks matter.\",\"signed_deviation_bps\":7.550000000000612,\"watch_threshold_bps\":10.0}"
     },
     {
-      "timestamp_utc": "2026-12-26T16:15:41+00:00",
-      "strategy": "cex_triangle",
-      "key": "ETH:USDT-BTC-ETH-USDT",
-      "asset": "ETH",
-      "direction": "USDT->BTC->ETH->USDT",
-      "venue": "Binance",
-      "gross_bps": "0.673348",
-      "stressed_bps": "-37.298681",
-      "candidate": "NO",
-      "capacity_usdt_est": "25.20",
-      "detail_json": "{\"extra_buffer_bps\":8.0,\"fee_bps_per_leg\":10.0,\"top_of_book_only\":true}"
-    },
-    {
-      "timestamp_utc": "2026-12-26T16:15:41+00:00",
-      "strategy": "cex_triangle",
-      "key": "SOL:USDT-BTC-SOL-USDT",
-      "asset": "SOL",
-      "direction": "USDT->BTC->SOL->USDT",
-      "venue": "Binance",
-      "gross_bps": "0.104962",
-      "stressed_bps": "-37.865362",
-      "candidate": "NO",
-      "capacity_usdt_est": "34.20",
-      "detail_json": "{\"extra_buffer_bps\":8.0,\"fee_bps_per_leg\":10.0,\"top_of_book_only\":true}"
-    },
-    {
-      "timestamp_utc": "2026-12-26T16:15:41+00:00",
-      "strategy": "cex_triangle",
-      "key": "SOL:USDT-SOL-BTC-USDT",
-      "asset": "SOL",
-      "direction": "USDT->SOL->BTC->USDT",
-      "venue": "Binance",
-      "gross_bps": "-2.595514",
-      "stressed_bps": "-40.557745",
-      "candidate": "NO",
-      "capacity_usdt_est": "910.80",
-      "detail_json": "{\"extra_buffer_bps\":8.0,\"fee_bps_per_leg\":10.0,\"top_of_book_only\":true}"
-    },
-    {
-      "timestamp_utc": "2026-12-26T16:15:41+00:00",
+      "timestamp_utc": "2026-12-26T18:53:43+00:00",
       "strategy": "cex_triangle",
       "key": "ETH:USDT-ETH-BTC-USDT",
       "asset": "ETH",
       "direction": "USDT->ETH->BTC->USDT",
       "venue": "Binance",
-      "gross_bps": "-3.871419",
-      "stressed_bps": "-41.829826",
+      "gross_bps": "0.651908",
+      "stressed_bps": "-37.320056",
       "candidate": "NO",
-      "capacity_usdt_est": "13135.88",
+      "capacity_usdt_est": "41276.23",
+      "detail_json": "{\"extra_buffer_bps\":8.0,\"fee_bps_per_leg\":10.0,\"top_of_book_only\":true}"
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:53:43+00:00",
+      "strategy": "cex_triangle",
+      "key": "SOL:USDT-SOL-BTC-USDT",
+      "asset": "SOL",
+      "direction": "USDT->SOL->BTC->USDT",
+      "venue": "Binance",
+      "gross_bps": "-1.145871",
+      "stressed_bps": "-39.112447",
+      "candidate": "NO",
+      "capacity_usdt_est": "726.61",
+      "detail_json": "{\"extra_buffer_bps\":8.0,\"fee_bps_per_leg\":10.0,\"top_of_book_only\":true}"
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:53:43+00:00",
+      "strategy": "cex_triangle",
+      "key": "SOL:USDT-BTC-SOL-USDT",
+      "asset": "SOL",
+      "direction": "USDT->BTC->SOL->USDT",
+      "venue": "Binance",
+      "gross_bps": "-1.335187",
+      "stressed_bps": "-39.301195",
+      "candidate": "NO",
+      "capacity_usdt_est": "278.25",
+      "detail_json": "{\"extra_buffer_bps\":8.0,\"fee_bps_per_leg\":10.0,\"top_of_book_only\":true}"
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:53:43+00:00",
+      "strategy": "cex_triangle",
+      "key": "ETH:USDT-BTC-ETH-USDT",
+      "asset": "ETH",
+      "direction": "USDT->BTC->ETH->USDT",
+      "venue": "Binance",
+      "gross_bps": "-3.852634",
+      "stressed_bps": "-41.811098",
+      "candidate": "NO",
+      "capacity_usdt_est": "28513.23",
       "detail_json": "{\"extra_buffer_bps\":8.0,\"fee_bps_per_leg\":10.0,\"top_of_book_only\":true}"
     }
   ],
