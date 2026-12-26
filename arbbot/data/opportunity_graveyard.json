@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T14:14:20+00:00",
+  "generated_at_utc": "2026-12-26T14:29:33+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 868,
+      "snapshots": 869,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 868,
-      "consecutive_non_survivals": 868,
+      "insufficient": 869,
+      "consecutive_non_survivals": 869,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 868,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 869,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-26T14:10:40+00:00",
+      "last_seen_utc": "2026-12-26T14:25:52+00:00",
       "last_latest_edge_bps": 14.5,
-      "last_median_positive_edge_bps": 16.5,
+      "last_median_positive_edge_bps": 16.0,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-26T14:14:20+00:00"
+      "updated_at_utc": "2026-12-26T14:29:33+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -350,11 +350,11 @@
     "funding_spread|BTWUSDT": {
       "strategy": "funding_spread",
       "label": "BTWUSDT",
-      "snapshots": 142,
+      "snapshots": 143,
       "survives": 53,
       "rejected": 70,
-      "insufficient": 19,
-      "consecutive_non_survivals": 5,
+      "insufficient": 20,
+      "consecutive_non_survivals": 6,
       "reason_counts": {
         "candidate age 169391s": 1,
         "4 independent 15m buckets; median adverse basis costs 3.24 funding periods; median aligned basis=-19.157 bps": 1,
@@ -466,20 +466,22 @@
         "EUR 250 executable adverse basis=134.485 bps, recovery=3.26 funding periods; require <= 3.00": 1,
         "persistence=0.452; need at least 0.70": 1,
         "latest/median edge ratio=0.125; latest=41.242 bps/8h, median=329.280; require >= 0.25 to rule out sharp edge decay": 1,
-        "latest funding direction matches 48% of independent basis buckets; require >= 50%": 1
+        "latest funding direction matches 48% of independent basis buckets; require >= 50%": 1,
+        "persistence=0.465; need at least 0.70": 1,
+        "latest/median edge ratio=0.143; latest=44.854 bps/8h, median=313.420; require >= 0.25 to rule out sharp edge decay": 1,
+        "latest funding direction matches 49% of independent basis buckets; require >= 50%": 1
       },
-      "last_verdict": "REJECTED",
-      "last_seen_utc": "2026-12-26T14:09:54+00:00",
-      "last_latest_edge_bps": 41.242,
-      "last_median_positive_edge_bps": 329.28,
-      "last_persistence": 0.4524,
+      "last_verdict": "INSUFFICIENT_EVIDENCE",
+      "last_seen_utc": "2026-12-26T14:25:03+00:00",
+      "last_latest_edge_bps": 44.854,
+      "last_median_positive_edge_bps": 313.42,
+      "last_persistence": 0.4651,
       "last_reasons": [
-        "EUR 250 executable adverse basis=134.485 bps, recovery=3.26 funding periods; require <= 3.00",
-        "persistence=0.452; need at least 0.70",
-        "latest/median edge ratio=0.125; latest=41.242 bps/8h, median=329.280; require >= 0.25 to rule out sharp edge decay",
-        "latest funding direction matches 48% of independent basis buckets; require >= 50%"
+        "persistence=0.465; need at least 0.70",
+        "latest/median edge ratio=0.143; latest=44.854 bps/8h, median=313.420; require >= 0.25 to rule out sharp edge decay",
+        "latest funding direction matches 49% of independent basis buckets; require >= 50%"
       ],
-      "updated_at_utc": "2026-12-26T14:14:20+00:00"
+      "updated_at_utc": "2026-12-26T14:29:33+00:00"
     },
     "funding_spread|STEEMUSDT": {
       "strategy": "funding_spread",
