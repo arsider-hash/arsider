@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T07:22:07+00:00",
+  "generated_at_utc": "2026-12-26T08:43:34+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 865,
+      "snapshots": 866,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 865,
-      "consecutive_non_survivals": 865,
+      "insufficient": 866,
+      "consecutive_non_survivals": 866,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 865,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 866,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-26T07:18:32+00:00",
-      "last_latest_edge_bps": 15.5,
+      "last_seen_utc": "2026-12-26T08:39:56+00:00",
+      "last_latest_edge_bps": 14.5,
       "last_median_positive_edge_bps": 17.25,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-26T07:22:07+00:00"
+      "updated_at_utc": "2026-12-26T08:43:34+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3631,34 +3631,38 @@
     "funding_spread|DIAUSDT": {
       "strategy": "funding_spread",
       "label": "DIAUSDT",
-      "snapshots": 6,
+      "snapshots": 7,
       "survives": 0,
-      "rejected": 6,
+      "rejected": 7,
       "insufficient": 0,
-      "consecutive_non_survivals": 6,
+      "consecutive_non_survivals": 7,
       "reason_counts": {
         "candidate age 112821s": 1,
         "persistence=0.562; need at least 0.70": 1,
-        "no matching executable-entry probe at EUR 250 for DIAUSDT long Bitget / short Gate": 6,
+        "no matching executable-entry probe at EUR 250 for DIAUSDT long Bitget / short Gate": 7,
         "candidate age 115272s": 1,
         "persistence=0.600; need at least 0.70": 1,
         "candidate age 145385s": 1,
         "candidate age 148589s": 1,
         "candidate age 163246s": 1,
         "5 observations; need at least 6": 2,
-        "candidate age 164407s": 1
+        "candidate age 164407s": 1,
+        "candidate age 169295s": 1,
+        "4 observations; need at least 6": 1,
+        "only 3 independent 15m basis buckets; need 4": 1
       },
       "last_verdict": "REJECTED",
       "last_seen_utc": "2026-12-24T09:41:59+00:00",
       "last_latest_edge_bps": 29.832,
-      "last_median_positive_edge_bps": 47.0,
+      "last_median_positive_edge_bps": 49.772,
       "last_persistence": 1.0,
       "last_reasons": [
-        "candidate age 164407s",
-        "5 observations; need at least 6",
+        "candidate age 169295s",
+        "4 observations; need at least 6",
+        "only 3 independent 15m basis buckets; need 4",
         "no matching executable-entry probe at EUR 250 for DIAUSDT long Bitget / short Gate"
       ],
-      "updated_at_utc": "2026-12-26T07:22:07+00:00"
+      "updated_at_utc": "2026-12-26T08:43:34+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
