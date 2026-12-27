@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T00:39:40+00:00",
+  "generated_at_utc": "2026-12-27T01:59:54+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -350,11 +350,11 @@
     "funding_spread|BTWUSDT": {
       "strategy": "funding_spread",
       "label": "BTWUSDT",
-      "snapshots": 148,
-      "survives": 53,
+      "snapshots": 149,
+      "survives": 54,
       "rejected": 71,
       "insufficient": 24,
-      "consecutive_non_survivals": 11,
+      "consecutive_non_survivals": 0,
       "reason_counts": {
         "candidate age 169391s": 1,
         "4 independent 15m buckets; median adverse basis costs 3.24 funding periods; median aligned basis=-19.157 bps": 1,
@@ -477,15 +477,13 @@
         "persistence=0.651; need at least 0.70": 1,
         "persistence=0.659; need at least 0.70": 1
       },
-      "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-27T00:35:09+00:00",
-      "last_latest_edge_bps": 43.084,
-      "last_median_positive_edge_bps": 27.313,
-      "last_persistence": 0.6667,
-      "last_reasons": [
-        "persistence=0.667; need at least 0.70"
-      ],
-      "updated_at_utc": "2026-12-27T00:39:40+00:00"
+      "last_verdict": "SURVIVES_KILLER",
+      "last_seen_utc": "2026-12-27T01:55:26+00:00",
+      "last_latest_edge_bps": 17.02,
+      "last_median_positive_edge_bps": 27.26,
+      "last_persistence": 0.7209,
+      "last_reasons": [],
+      "updated_at_utc": "2026-12-27T01:59:54+00:00"
     },
     "funding_spread|STEEMUSDT": {
       "strategy": "funding_spread",
