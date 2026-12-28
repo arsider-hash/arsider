@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T08:11:08+00:00",
+  "generated_at_utc": "2026-12-28T12:31:34+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -3733,23 +3733,21 @@
     "funding_spread|SOXSUSDT": {
       "strategy": "funding_spread",
       "label": "SOXSUSDT",
-      "snapshots": 1,
-      "survives": 0,
+      "snapshots": 2,
+      "survives": 1,
       "rejected": 0,
       "insufficient": 1,
-      "consecutive_non_survivals": 1,
+      "consecutive_non_survivals": 0,
       "reason_counts": {
         "persistence=0.583; need at least 0.70": 1
       },
-      "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-28T08:06:38+00:00",
-      "last_latest_edge_bps": 16.182,
-      "last_median_positive_edge_bps": 29.306,
-      "last_persistence": 0.5833,
-      "last_reasons": [
-        "persistence=0.583; need at least 0.70"
-      ],
-      "updated_at_utc": "2026-12-28T08:11:08+00:00"
+      "last_verdict": "SURVIVES_KILLER",
+      "last_seen_utc": "2026-12-28T12:27:24+00:00",
+      "last_latest_edge_bps": 10.732,
+      "last_median_positive_edge_bps": 22.744,
+      "last_persistence": 0.7273,
+      "last_reasons": [],
+      "updated_at_utc": "2026-12-28T12:31:34+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
