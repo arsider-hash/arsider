@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T13:35:08+00:00",
-  "verdict": "SURVIVES_KILLER",
+  "generated_at_utc": "2026-12-29T17:11:42+00:00",
+  "verdict": "REJECTED",
   "selected": {
     "key": "funding_spread|FRAXUSDT",
     "strategy": "funding_spread",
@@ -15,10 +15,10 @@
     "max_edge_bps": 36.494,
     "latest_edge_bps": 34.724,
     "research_score": 80.83,
-    "classification": "strong_watch",
+    "classification": "noise",
     "last_seen_utc": "2026-12-29T13:30:48+00:00",
-    "latest_age_seconds": 102.2,
-    "current_signal_fresh": true,
+    "latest_age_seconds": 13096.9,
+    "current_signal_fresh": false,
     "current_direction_stability": 0.8333,
     "current_direction_observations": 5,
     "direction_stability_required_for_watch": 0.5,
@@ -166,9 +166,9 @@
   "checks": [
     {
       "check": "freshness",
-      "status": "PASS",
+      "status": "FAIL",
       "severity": "hard",
-      "detail": "candidate age 261s"
+      "detail": "candidate age 13255s"
     },
     {
       "check": "sample_presence",
@@ -220,9 +220,9 @@
     },
     {
       "check": "funding_executable_entry",
-      "status": "PASS",
+      "status": "INSUFFICIENT",
       "severity": "hard",
-      "detail": "EUR 250 executable adverse basis=33.601 bps, recovery=0.97 funding periods; require <= 3.00"
+      "detail": "no matching executable-entry probe at EUR 250 for FRAXUSDT long Bitget / short Gate"
     },
     {
       "check": "shadow_evidence",
@@ -231,8 +231,12 @@
       "detail": "no matching shadow history"
     }
   ],
-  "hard_failures": [],
-  "insufficient_evidence": [],
+  "hard_failures": [
+    "candidate age 13255s"
+  ],
+  "insufficient_evidence": [
+    "no matching executable-entry probe at EUR 250 for FRAXUSDT long Bitget / short Gate"
+  ],
   "policy": {
     "max_staleness_seconds": 900,
     "min_candidate_observations": 6,
