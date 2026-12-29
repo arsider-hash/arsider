@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T20:56:35+00:00",
+  "generated_at_utc": "2026-12-29T21:02:33+00:00",
   "verdict": "INSUFFICIENT_EVIDENCE",
   "selected": {
     "key": "funding_spread|DRAMUSDT",
@@ -11,13 +11,13 @@
     "positive_observations": 5,
     "persistence": 1.0,
     "median_positive_edge_bps": 34.344,
-    "p90_positive_edge_bps": 40.396,
-    "max_edge_bps": 40.396,
-    "latest_edge_bps": 40.396,
+    "p90_positive_edge_bps": 42.802,
+    "max_edge_bps": 42.802,
+    "latest_edge_bps": 42.802,
     "research_score": 88.33,
     "classification": "strong_watch",
-    "last_seen_utc": "2026-12-29T20:52:26+00:00",
-    "latest_age_seconds": 92.7,
+    "last_seen_utc": "2026-12-29T20:58:08+00:00",
+    "latest_age_seconds": 104.9,
     "current_signal_fresh": true,
     "current_direction_stability": 1.0,
     "current_direction_observations": 5,
@@ -168,7 +168,7 @@
       "check": "freshness",
       "status": "PASS",
       "severity": "hard",
-      "detail": "candidate age 250s"
+      "detail": "candidate age 266s"
     },
     {
       "check": "sample_presence",
@@ -192,7 +192,7 @@
       "check": "latest_edge_sign",
       "status": "PASS",
       "severity": "soft",
-      "detail": "latest_edge_bps=40.3960"
+      "detail": "latest_edge_bps=42.8020"
     },
     {
       "check": "economic_relevance",
@@ -204,7 +204,7 @@
       "check": "funding_regime_decay",
       "status": "PASS",
       "severity": "hard",
-      "detail": "latest/median edge ratio=1.176; latest=40.396 bps/8h, median=34.344; require >= 0.25 to rule out sharp edge decay"
+      "detail": "latest/median edge ratio=1.246; latest=42.802 bps/8h, median=34.344; require >= 0.25 to rule out sharp edge decay"
     },
     {
       "check": "funding_basis_persistence",
