@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T10:10:58+00:00",
+  "generated_at_utc": "2026-12-29T13:13:00+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 895,
+      "snapshots": 896,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 895,
-      "consecutive_non_survivals": 895,
+      "insufficient": 896,
+      "consecutive_non_survivals": 896,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 895,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 896,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-29T10:07:18+00:00",
-      "last_latest_edge_bps": 17.5,
+      "last_seen_utc": "2026-12-29T13:09:21+00:00",
+      "last_latest_edge_bps": 15.5,
       "last_median_positive_edge_bps": 30.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-29T10:10:58+00:00"
+      "updated_at_utc": "2026-12-29T13:13:00+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3765,6 +3765,27 @@
         "no matching executable-entry probe at EUR 250 for SOXSUSDT short Bitget / long Gate"
       ],
       "updated_at_utc": "2026-12-29T02:32:52+00:00"
+    },
+    "funding_spread|FRAXUSDT": {
+      "strategy": "funding_spread",
+      "label": "FRAXUSDT",
+      "snapshots": 1,
+      "survives": 0,
+      "rejected": 0,
+      "insufficient": 1,
+      "consecutive_non_survivals": 1,
+      "reason_counts": {
+        "5 observations; need at least 6": 1
+      },
+      "last_verdict": "INSUFFICIENT_EVIDENCE",
+      "last_seen_utc": "2026-12-29T13:08:37+00:00",
+      "last_latest_edge_bps": 35.602,
+      "last_median_positive_edge_bps": 32.848,
+      "last_persistence": 0.8,
+      "last_reasons": [
+        "5 observations; need at least 6"
+      ],
+      "updated_at_utc": "2026-12-29T13:13:00+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
