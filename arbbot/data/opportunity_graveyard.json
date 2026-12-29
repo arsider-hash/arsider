@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T13:13:00+00:00",
+  "generated_at_utc": "2026-12-29T13:35:09+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -3769,23 +3769,21 @@
     "funding_spread|FRAXUSDT": {
       "strategy": "funding_spread",
       "label": "FRAXUSDT",
-      "snapshots": 1,
-      "survives": 0,
+      "snapshots": 2,
+      "survives": 1,
       "rejected": 0,
       "insufficient": 1,
-      "consecutive_non_survivals": 1,
+      "consecutive_non_survivals": 0,
       "reason_counts": {
         "5 observations; need at least 6": 1
       },
-      "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-29T13:08:37+00:00",
-      "last_latest_edge_bps": 35.602,
-      "last_median_positive_edge_bps": 32.848,
-      "last_persistence": 0.8,
-      "last_reasons": [
-        "5 observations; need at least 6"
-      ],
-      "updated_at_utc": "2026-12-29T13:13:00+00:00"
+      "last_verdict": "SURVIVES_KILLER",
+      "last_seen_utc": "2026-12-29T13:30:48+00:00",
+      "last_latest_edge_bps": 34.724,
+      "last_median_positive_edge_bps": 34.724,
+      "last_persistence": 0.8333,
+      "last_reasons": [],
+      "updated_at_utc": "2026-12-29T13:35:09+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
