@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T04:38:00+00:00",
+  "generated_at_utc": "2026-12-29T05:02:43+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 892,
+      "snapshots": 893,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 892,
-      "consecutive_non_survivals": 892,
+      "insufficient": 893,
+      "consecutive_non_survivals": 893,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 892,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 893,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-29T04:34:30+00:00",
+      "last_seen_utc": "2026-12-29T04:59:02+00:00",
       "last_latest_edge_bps": 30.5,
       "last_median_positive_edge_bps": 30.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-29T04:38:00+00:00"
+      "updated_at_utc": "2026-12-29T05:02:43+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -1482,30 +1482,31 @@
     "funding_spread|SAMSUNGUSDT": {
       "strategy": "funding_spread",
       "label": "SAMSUNGUSDT",
-      "snapshots": 8,
+      "snapshots": 9,
       "survives": 0,
       "rejected": 3,
-      "insufficient": 5,
-      "consecutive_non_survivals": 8,
+      "insufficient": 6,
+      "consecutive_non_survivals": 9,
       "reason_counts": {
         "4 observations; need at least 6": 3,
         "5 observations; need at least 6": 2,
         "candidate age 128803s": 1,
-        "no matching executable-entry probe at EUR 250 for SAMSUNGUSDT long Bitget / short Gate": 4,
+        "no matching executable-entry probe at EUR 250 for SAMSUNGUSDT long Bitget / short Gate": 5,
         "candidate age 132988s": 1,
         "candidate age 155216s": 1,
-        "latest/median edge ratio=0.001; latest=0.022 bps/8h, median=21.662; require >= 0.25 to rule out sharp edge decay": 1
+        "latest/median edge ratio=0.001; latest=0.022 bps/8h, median=21.662; require >= 0.25 to rule out sharp edge decay": 1,
+        "latest/median edge ratio=0.016; latest=0.340 bps/8h, median=21.662; require >= 0.25 to rule out sharp edge decay": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-29T04:34:00+00:00",
-      "last_latest_edge_bps": 0.022,
+      "last_seen_utc": "2026-12-29T04:58:14+00:00",
+      "last_latest_edge_bps": 0.34,
       "last_median_positive_edge_bps": 21.662,
-      "last_persistence": 0.75,
+      "last_persistence": 0.7059,
       "last_reasons": [
-        "latest/median edge ratio=0.001; latest=0.022 bps/8h, median=21.662; require >= 0.25 to rule out sharp edge decay",
+        "latest/median edge ratio=0.016; latest=0.340 bps/8h, median=21.662; require >= 0.25 to rule out sharp edge decay",
         "no matching executable-entry probe at EUR 250 for SAMSUNGUSDT long Bitget / short Gate"
       ],
-      "updated_at_utc": "2026-12-29T04:38:00+00:00"
+      "updated_at_utc": "2026-12-29T05:02:43+00:00"
     },
     "funding_spread|NMRUSDT": {
       "strategy": "funding_spread",
