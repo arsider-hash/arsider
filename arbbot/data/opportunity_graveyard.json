@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T16:51:44+00:00",
+  "generated_at_utc": "2026-12-30T17:03:38+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 908,
+      "snapshots": 909,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 908,
-      "consecutive_non_survivals": 908,
+      "insufficient": 909,
+      "consecutive_non_survivals": 909,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 908,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 909,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-30T16:48:08+00:00",
+      "last_seen_utc": "2026-12-30T16:59:55+00:00",
       "last_latest_edge_bps": 15.5,
       "last_median_positive_edge_bps": 24.5,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-30T16:51:44+00:00"
+      "updated_at_utc": "2026-12-30T17:03:38+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -3769,15 +3769,15 @@
     "funding_spread|FRAXUSDT": {
       "strategy": "funding_spread",
       "label": "FRAXUSDT",
-      "snapshots": 12,
+      "snapshots": 13,
       "survives": 1,
-      "rejected": 10,
+      "rejected": 11,
       "insufficient": 1,
-      "consecutive_non_survivals": 10,
+      "consecutive_non_survivals": 11,
       "reason_counts": {
         "5 observations; need at least 6": 1,
         "candidate age 13255s": 1,
-        "no matching executable-entry probe at EUR 250 for FRAXUSDT long Bitget / short Gate": 10,
+        "no matching executable-entry probe at EUR 250 for FRAXUSDT long Bitget / short Gate": 11,
         "candidate age 16512s": 1,
         "candidate age 44954s": 1,
         "candidate age 51905s": 1,
@@ -3786,7 +3786,8 @@
         "candidate age 70314s": 1,
         "candidate age 79425s": 1,
         "candidate age 88639s": 1,
-        "candidate age 98456s": 1
+        "candidate age 98456s": 1,
+        "candidate age 99170s": 1
       },
       "last_verdict": "REJECTED",
       "last_seen_utc": "2026-12-29T13:30:48+00:00",
@@ -3794,10 +3795,10 @@
       "last_median_positive_edge_bps": 34.724,
       "last_persistence": 0.8333,
       "last_reasons": [
-        "candidate age 98456s",
+        "candidate age 99170s",
         "no matching executable-entry probe at EUR 250 for FRAXUSDT long Bitget / short Gate"
       ],
-      "updated_at_utc": "2026-12-30T16:51:44+00:00"
+      "updated_at_utc": "2026-12-30T17:03:38+00:00"
     },
     "funding_spread|DRAMUSDT": {
       "strategy": "funding_spread",
