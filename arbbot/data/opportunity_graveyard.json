@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T18:55:15+00:00",
+  "generated_at_utc": "2026-12-30T20:47:30+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -3822,23 +3822,21 @@
     "funding_spread|REDUSDT": {
       "strategy": "funding_spread",
       "label": "REDUSDT",
-      "snapshots": 1,
-      "survives": 0,
+      "snapshots": 2,
+      "survives": 1,
       "rejected": 0,
       "insufficient": 1,
-      "consecutive_non_survivals": 1,
+      "consecutive_non_survivals": 0,
       "reason_counts": {
         "5 observations; need at least 6": 1
       },
-      "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-30T18:50:47+00:00",
-      "last_latest_edge_bps": 56.176,
-      "last_median_positive_edge_bps": 56.176,
+      "last_verdict": "SURVIVES_KILLER",
+      "last_seen_utc": "2026-12-30T20:43:07+00:00",
+      "last_latest_edge_bps": 26.664,
+      "last_median_positive_edge_bps": 41.42,
       "last_persistence": 1.0,
-      "last_reasons": [
-        "5 observations; need at least 6"
-      ],
-      "updated_at_utc": "2026-12-30T18:55:15+00:00"
+      "last_reasons": [],
+      "updated_at_utc": "2026-12-30T20:47:30+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
