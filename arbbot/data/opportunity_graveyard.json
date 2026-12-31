@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T01:42:14+00:00",
+  "generated_at_utc": "2026-12-31T03:12:21+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -3822,24 +3822,22 @@
     "funding_spread|REDUSDT": {
       "strategy": "funding_spread",
       "label": "REDUSDT",
-      "snapshots": 6,
-      "survives": 4,
+      "snapshots": 7,
+      "survives": 5,
       "rejected": 0,
       "insufficient": 2,
-      "consecutive_non_survivals": 1,
+      "consecutive_non_survivals": 0,
       "reason_counts": {
         "5 observations; need at least 6": 1,
         "latest/median edge ratio=0.187; latest=4.868 bps/8h, median=25.996; require >= 0.25 to rule out sharp edge decay": 1
       },
-      "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-31T01:38:07+00:00",
-      "last_latest_edge_bps": 4.868,
-      "last_median_positive_edge_bps": 25.996,
+      "last_verdict": "SURVIVES_KILLER",
+      "last_seen_utc": "2026-12-31T03:07:48+00:00",
+      "last_latest_edge_bps": 10.05,
+      "last_median_positive_edge_bps": 19.933,
       "last_persistence": 1.0,
-      "last_reasons": [
-        "latest/median edge ratio=0.187; latest=4.868 bps/8h, median=25.996; require >= 0.25 to rule out sharp edge decay"
-      ],
-      "updated_at_utc": "2026-12-31T01:42:14+00:00"
+      "last_reasons": [],
+      "updated_at_utc": "2026-12-31T03:12:21+00:00"
     }
   },
   "note": "Historical failure memory is diagnostic evidence only. It cannot loosen gates or create READY."
