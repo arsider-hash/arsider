@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T03:12:21+00:00",
+  "generated_at_utc": "2026-12-31T03:28:40+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 911,
+      "snapshots": 912,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 911,
-      "consecutive_non_survivals": 911,
+      "insufficient": 912,
+      "consecutive_non_survivals": 912,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 911,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 912,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2026-12-31T01:38:41+00:00",
-      "last_latest_edge_bps": 14.5,
-      "last_median_positive_edge_bps": 19.0,
+      "last_seen_utc": "2026-12-31T03:25:05+00:00",
+      "last_latest_edge_bps": 15.5,
+      "last_median_positive_edge_bps": 18.0,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2026-12-31T01:42:14+00:00"
+      "updated_at_utc": "2026-12-31T03:28:40+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -350,11 +350,11 @@
     "funding_spread|BTWUSDT": {
       "strategy": "funding_spread",
       "label": "BTWUSDT",
-      "snapshots": 157,
+      "snapshots": 158,
       "survives": 61,
-      "rejected": 71,
+      "rejected": 72,
       "insufficient": 25,
-      "consecutive_non_survivals": 0,
+      "consecutive_non_survivals": 1,
       "reason_counts": {
         "candidate age 169391s": 1,
         "4 independent 15m buckets; median adverse basis costs 3.24 funding periods; median aligned basis=-19.157 bps": 1,
@@ -389,7 +389,7 @@
         "persistence=0.566; need at least 0.70": 1,
         "candidate age 7535s": 1,
         "persistence=0.635; need at least 0.70": 1,
-        "no matching executable-entry probe at EUR 250 for BTWUSDT short Bitget / long Gate": 8,
+        "no matching executable-entry probe at EUR 250 for BTWUSDT short Bitget / long Gate": 9,
         "candidate age 8434s": 1,
         "persistence=0.647; need at least 0.70": 1,
         "candidate age 14059s": 1,
@@ -476,15 +476,19 @@
         "persistence=0.578; need at least 0.70": 1,
         "persistence=0.651; need at least 0.70": 1,
         "persistence=0.659; need at least 0.70": 1,
-        "latest/median edge ratio=0.180; latest=4.494 bps/8h, median=24.996; require >= 0.25 to rule out sharp edge decay": 1
+        "latest/median edge ratio=0.180; latest=4.494 bps/8h, median=24.996; require >= 0.25 to rule out sharp edge decay": 1,
+        "candidate age 6633s": 1
       },
-      "last_verdict": "SURVIVES_KILLER",
-      "last_seen_utc": "2026-12-28T03:33:43+00:00",
-      "last_latest_edge_bps": 4.872,
-      "last_median_positive_edge_bps": 16.97,
-      "last_persistence": 0.7674,
-      "last_reasons": [],
-      "updated_at_utc": "2026-12-28T03:37:49+00:00"
+      "last_verdict": "REJECTED",
+      "last_seen_utc": "2026-12-31T01:38:07+00:00",
+      "last_latest_edge_bps": 33.166,
+      "last_median_positive_edge_bps": 48.132,
+      "last_persistence": 0.7838,
+      "last_reasons": [
+        "candidate age 6633s",
+        "no matching executable-entry probe at EUR 250 for BTWUSDT short Bitget / long Gate"
+      ],
+      "updated_at_utc": "2026-12-31T03:28:40+00:00"
     },
     "funding_spread|STEEMUSDT": {
       "strategy": "funding_spread",
