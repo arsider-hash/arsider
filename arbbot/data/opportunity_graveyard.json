@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-02T03:23:48+00:00",
+  "generated_at_utc": "2027-01-02T06:06:10+00:00",
   "mode": "falsification_memory_only",
   "can_promote_candidate": false,
   "entries": {
@@ -30,13 +30,13 @@
     "stable_dislocation|FDUSD:Binance": {
       "strategy": "stable_dislocation",
       "label": "FDUSD:Binance",
-      "snapshots": 917,
+      "snapshots": 918,
       "survives": 0,
       "rejected": 0,
-      "insufficient": 917,
-      "consecutive_non_survivals": 917,
+      "insufficient": 918,
+      "consecutive_non_survivals": 918,
       "reason_counts": {
-        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 917,
+        "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified": 918,
         "persistence=0.486; need at least 0.70": 1,
         "persistence=0.500; need at least 0.70": 2,
         "persistence=0.543; need at least 0.70": 1,
@@ -56,14 +56,14 @@
         "persistence=0.567; need at least 0.70": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2027-01-02T03:20:05+00:00",
-      "last_latest_edge_bps": 63.5,
-      "last_median_positive_edge_bps": 37.5,
+      "last_seen_utc": "2027-01-02T06:02:30+00:00",
+      "last_latest_edge_bps": 64.5,
+      "last_median_positive_edge_bps": 38.0,
       "last_persistence": 1.0,
       "last_reasons": [
         "peg deviation is not executable profit until a concrete redemption/convergence exit path, fees and settlement friction are verified"
       ],
-      "updated_at_utc": "2027-01-02T03:23:48+00:00"
+      "updated_at_utc": "2027-01-02T06:06:10+00:00"
     },
     "funding_spread|VTHOUSDT": {
       "strategy": "funding_spread",
@@ -350,11 +350,11 @@
     "funding_spread|BTWUSDT": {
       "strategy": "funding_spread",
       "label": "BTWUSDT",
-      "snapshots": 184,
+      "snapshots": 185,
       "survives": 83,
       "rejected": 73,
-      "insufficient": 28,
-      "consecutive_non_survivals": 3,
+      "insufficient": 29,
+      "consecutive_non_survivals": 4,
       "reason_counts": {
         "candidate age 169391s": 1,
         "4 independent 15m buckets; median adverse basis costs 3.24 funding periods; median aligned basis=-19.157 bps": 1,
@@ -389,7 +389,7 @@
         "persistence=0.566; need at least 0.70": 1,
         "candidate age 7535s": 1,
         "persistence=0.635; need at least 0.70": 1,
-        "no matching executable-entry probe at EUR 250 for BTWUSDT short Bitget / long Gate": 10,
+        "no matching executable-entry probe at EUR 250 for BTWUSDT short Bitget / long Gate": 11,
         "candidate age 8434s": 1,
         "persistence=0.647; need at least 0.70": 1,
         "candidate age 14059s": 1,
@@ -481,17 +481,19 @@
         "candidate age 19300s": 1,
         "latest/median edge ratio=0.166; latest=6.070 bps/8h, median=36.556; require >= 0.25 to rule out sharp edge decay": 1,
         "latest/median edge ratio=0.137; latest=4.998 bps/8h, median=36.556; require >= 0.25 to rule out sharp edge decay": 1,
-        "latest/median edge ratio=0.144; latest=5.260 bps/8h, median=36.507; require >= 0.25 to rule out sharp edge decay": 1
+        "latest/median edge ratio=0.144; latest=5.260 bps/8h, median=36.507; require >= 0.25 to rule out sharp edge decay": 1,
+        "latest/median edge ratio=0.007; latest=0.254 bps/8h, median=36.507; require >= 0.25 to rule out sharp edge decay": 1
       },
       "last_verdict": "INSUFFICIENT_EVIDENCE",
-      "last_seen_utc": "2027-01-02T03:19:12+00:00",
-      "last_latest_edge_bps": 5.26,
+      "last_seen_utc": "2027-01-02T06:01:38+00:00",
+      "last_latest_edge_bps": 0.254,
       "last_median_positive_edge_bps": 36.507,
-      "last_persistence": 1.0,
+      "last_persistence": 0.9412,
       "last_reasons": [
-        "latest/median edge ratio=0.144; latest=5.260 bps/8h, median=36.507; require >= 0.25 to rule out sharp edge decay"
+        "latest/median edge ratio=0.007; latest=0.254 bps/8h, median=36.507; require >= 0.25 to rule out sharp edge decay",
+        "no matching executable-entry probe at EUR 250 for BTWUSDT short Bitget / long Gate"
       ],
-      "updated_at_utc": "2027-01-02T03:23:48+00:00"
+      "updated_at_utc": "2027-01-02T06:06:10+00:00"
     },
     "funding_spread|STEEMUSDT": {
       "strategy": "funding_spread",
